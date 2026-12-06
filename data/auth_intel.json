@@ -1,5 +1,14 @@
 [
     {
+        "id": "OTX-6aed32c8",
+        "severity": "HIGH",
+        "date": "2026-12-06",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "A Dish Served Lukewarm: The Refrigerator Botnet",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6aeca135",
         "severity": "HIGH",
         "date": "2026-12-05",
@@ -81,102 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6aeb2420",
-        "severity": "HIGH",
-        "date": "2026-12-04",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Poisoned Source: APT29 Watering Holes Targets Mobile Devices",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-d-ftdh52",
+        "id": "VT-f-b771ca",
         "severity": "CRITICAL",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**IOC found on ThreatFox**\n\n**IOC:** ftdh521b.fvkdesign.com\n**IOC Type:** domain\n**Threat Type:** payload_delivery\n**Mal...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_Nitol_May_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: https://v...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-da7135",
+        "id": "VT-f-5bd28f",
         "severity": "CRITICAL",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Android banker/SMS stealer. C2: https://g1godann-default-rtdb.firebaseio.com (Firebase project g1godann). Distributed vi...",
+        "desc": "[b]Original filename (SHA256)[/b] : 5bd28fe955758bec48b03f8cda0848502930d969e3934b84754eaa806242acae\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-9aa371",
+        "id": "VT-f-b771ca",
         "severity": "CRITICAL",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: RAT_Plasma\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https://github.com/Neo23x0/s...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: ZxShell_Related_Malware_CN_Group_Jul17_2\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-9aa371",
+        "id": "VT-f-28c2ec",
         "severity": "CRITICAL",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_NET_LimeCrypter_RunPE_Jan24\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE...",
+        "desc": "[b]Original filename[/b] : 28c2ec5c98699e18314a538faf6b40c5a6947165c99ae4237dc48bc259b0be07\n\nComment added on 2026-12-06...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-47bc32",
+        "id": "VT-f-789c17",
         "severity": "CRITICAL",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Base64_Encoded_Hex_Encoded_Code\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: ht...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: APT_MAL_SnakeKeylogger_Jun22_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-383c04",
+        "id": "VT-f-cb63f0",
         "severity": "CRITICAL",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 383c0494ce4bf436241427fdb5e190e62c42362a946ad0b9e652d0e6d7297c74\n\nComment added on 2026-12-05...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_CobianRAT_Jul24\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: https...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-92d2c6",
+        "id": "VT-f-cb63f0",
         "severity": "CRITICAL",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : 92d2c6b2615c1c0247c968d7ce31f8991ce6db61a56c5514228b20c2d9244361\n\nComment added on 2...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: CN_disclosed_20180208_c\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https://github....",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-aef1ed",
+        "id": "VT-f-eb29eb",
         "severity": "CRITICAL",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**File Info:**\n\n**Filename:**\n2026-12-04_62390d094f2e7aebe6e682dd11b3adf3_cobalt-strike_coinminer_glassworm_poet-rat_sli...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_JS_NullReceiver_Aug26\nRULE_TYPE: THOR APT Scanner's rule set ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-ff7ede",
+        "id": "VT-f-699e47",
         "severity": "CRITICAL",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Go_Binary_Function_Name_Oct24\nRULE_TYPE: THOR APT Scanner's rule set...",
+        "desc": "**Malware Family Detected On MalwareBazaar**\n\n**Filename (as uploaded):** 699e4779bd3ecce49742d50de74dad444ee811bf79df3b...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-ff7ede",
+        "id": "VT-f-155d32",
         "severity": "CRITICAL",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_PS_W_Hidden_Ext1\nRULE_TYPE: THOR APT Scanner's rule set only...",
+        "desc": "[b]Original filename[/b] : 155d32f82292db9e9f840e6d216a2421f9906933a89a87d3b1d9f2619abaa230\n\nComment added on 2026-12-06...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
