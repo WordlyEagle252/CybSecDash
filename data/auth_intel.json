@@ -1,5 +1,68 @@
 [
     {
+        "id": "OTX-6b16f985",
+        "severity": "HIGH",
+        "date": "2026-12-07",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Operation Silent Payout: Payment Fraud Across Latin America and Beyond, and a Quarter-Million-Dollar Theft",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b16c5a1",
+        "severity": "HIGH",
+        "date": "2026-12-07",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Emperador Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b16c29b",
+        "severity": "HIGH",
+        "date": "2026-12-07",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "LawfulRAT: Rust-Based macOS RAT Poses as TradingView",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b166a22",
+        "severity": "HIGH",
+        "date": "2026-12-07",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Settra Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b141aa6",
+        "severity": "HIGH",
+        "date": "2026-12-07",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Fake GTA VI Download and Cloud Gaming Sites use ClickFix to Deliver HijackLoader",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b13c8f1",
+        "severity": "HIGH",
+        "date": "2026-12-07",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Autonomous AI Agent Attack on Perplexity",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b135c3f",
+        "severity": "HIGH",
+        "date": "2026-12-07",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Credential-stealing VBS malware references DEUTZ",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6aeeb5bc",
         "severity": "HIGH",
         "date": "2026-12-07",
@@ -27,156 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6aed32c8",
-        "severity": "HIGH",
-        "date": "2026-12-06",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "A Dish Served Lukewarm: The Refrigerator Botnet",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6aeca135",
-        "severity": "HIGH",
-        "date": "2026-12-05",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "CWPdoor: The Invisible Backdoor Living Inside Control Web Panel",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6aec6059",
-        "severity": "HIGH",
-        "date": "2026-12-05",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Inside Phexia: A macOS malware delivered through ClickFix",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6aec3e07",
-        "severity": "HIGH",
-        "date": "2026-12-05",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Summary of Malicious Program Distribution via Goddess of Victory: NIKKE PC Launcher",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b12e09a",
-        "severity": "HIGH",
-        "date": "2026-12-04",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "4EverAble2Shell three weeks on: who came after the first miner",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b12e099",
-        "severity": "HIGH",
-        "date": "2026-12-04",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "PhantomScan: A Multi-Stage Malware Loader Abusing Canon's Signed Scan Utility",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b12dff4",
-        "severity": "HIGH",
-        "date": "2026-12-04",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "OpenEMR Electronic Health Record Platform Under Siege",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-f-695e81",
+        "id": "VT-u-7a259c",
         "severity": "CRITICAL",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetCurrentThreadId\nRULE_TYPE: THOR APT Scanner's rule set on...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/cyhammad/quizpanelfinal/refs/heads/main/init\n**Thre...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-f2d383",
+        "id": "VT-u-955dd9",
         "severity": "CRITICAL",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetCurrentThreadId\nRULE_TYPE: THOR APT Scanner's rule set on...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/VishwaNadeen/Smart-Healthcare-Platform/refs/heads/m...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-830cbd",
+        "id": "VT-f-d9ab09",
         "severity": "CRITICAL",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetCurrentThreadId\nRULE_TYPE: THOR APT Scanner's rule set on...",
+        "desc": "[b]Original filename (SHA256)[/b] : d9ab099db5bde39055da432a0edfcb24e083d33975b2249fc4073a1c058ed3d0\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-9f7a1a",
+        "id": "VT-u-b75e0b",
         "severity": "CRITICAL",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetCurrentThreadId\nRULE_TYPE: THOR APT Scanner's rule set on...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/tanvir1418/reduxCart/refs/heads/master/init\n**Threa...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-dc5ee4",
+        "id": "VT-f-5337ca",
         "severity": "CRITICAL",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetCurrentThreadId\nRULE_TYPE: THOR APT Scanner's rule set on...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_PS1_OBFUSC_Nov23_5\nRULE_TYPE: THOR APT Scanner's rule set only \ud83d\udd28\nRUL...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-109569",
+        "id": "VT-f-046d73",
         "severity": "CRITICAL",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetCurrentThreadId\nRULE_TYPE: THOR APT Scanner's rule set on...",
+        "desc": "ELF DIGEST non-profit Sandbox:\n\nDomains: c.root-servers.net\n\n Analysis Report: https://elfdigest.com/brief/046d73986bfdf...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-f50f57",
+        "id": "VT-f-5337ca",
         "severity": "CRITICAL",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetCurrentThreadId\nRULE_TYPE: THOR APT Scanner's rule set on...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_PS1_OBFUSC_Split_Indicator_Aug23_1\nRULE_TYPE: THOR APT Scanner's rul...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-64a9e6",
+        "id": "VT-f-7eef14",
         "severity": "CRITICAL",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetCurrentThreadId\nRULE_TYPE: THOR APT Scanner's rule set on...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_Go_No_Build_Marker_Jun23\nRULE_TYPE: THOR APT Scanner's rule s...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-3091c1",
+        "id": "VT-u-53ad36",
         "severity": "CRITICAL",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetCurrentThreadId\nRULE_TYPE: THOR APT Scanner's rule set on...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/ovijet/ovijet-portfolio/refs/heads/main/postcss.con...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-b5ffbf",
+        "id": "VT-f-5337ca",
         "severity": "CRITICAL",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetCurrentThreadId\nRULE_TYPE: THOR APT Scanner's rule set on...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_Base64_String_Split_Jan22\nRULE_TYPE: THOR APT Scanner's rule ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
