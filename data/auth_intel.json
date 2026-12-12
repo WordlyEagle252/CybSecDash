@@ -1,182 +1,182 @@
 [
     {
+        "id": "OTX-6af52586",
+        "severity": "HIGH",
+        "date": "2026-12-12",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "SCKit Worm Installs Rogue ScreenConnect Clients and Session Cookie Relays Across Hundreds of Endpoints",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b1c6891",
+        "severity": "HIGH",
+        "date": "2026-12-11",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b1c6890",
+        "severity": "HIGH",
+        "date": "2026-12-11",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard's .NET arsenal",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b1c04e3",
+        "severity": "HIGH",
+        "date": "2026-12-11",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "NemesIIS Exploitation (CVE-2026-142748)",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b1bf0bc",
+        "severity": "HIGH",
+        "date": "2026-12-11",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b1bf0bb",
+        "severity": "HIGH",
+        "date": "2026-12-11",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "GTA VI Malware: Two Lures, One Backdoor",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6af46b3b",
+        "severity": "HIGH",
+        "date": "2026-12-11",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Off the Rails: Inside an Exposed Silent Lynx Server",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6b1ab7ec",
         "severity": "HIGH",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "product": "Enterprise Infrastructure",
         "source": "AlienVault OTX",
         "desc": "NemesIIS (CVE-2026-142748): Active RCE Exploitation of Microsoft IIS",
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b1a61c0",
+        "id": "OTX-6b1aee31",
         "severity": "HIGH",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "product": "Enterprise Infrastructure",
         "source": "AlienVault OTX",
-        "desc": "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "desc": "Overview of the Microsoft IIS ASP.NET vulnerability (CVE-2026-142748)",
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b1a6185",
+        "id": "OTX-6b1aee31",
         "severity": "HIGH",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "product": "Enterprise Infrastructure",
         "source": "AlienVault OTX",
-        "desc": "Weyhro Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "desc": "StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing",
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b1a33c6",
-        "severity": "HIGH",
-        "date": "2026-12-10",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "CVE-2026-142748: Pre-Authentication Remote Code Execution in IIS and ASP.NET Framework",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b1a33c6",
-        "severity": "HIGH",
-        "date": "2026-12-10",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "How Attackers Abuse Your Organization's AI Resources",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b1a3385",
-        "severity": "HIGH",
-        "date": "2026-12-10",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Fake high-yield investment app runs a UPI Ponzi scheme and harvests Aadhaar data from Indian users",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b19b471",
-        "severity": "HIGH",
-        "date": "2026-12-10",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "NemesIIS: Exploitation Attempts and ASP.NET Machine Key Targeting",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b19b2f7",
-        "severity": "HIGH",
-        "date": "2026-12-10",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b19b24d",
-        "severity": "HIGH",
-        "date": "2026-12-10",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Attackers Target Agents via The Skill Supply Chain",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b197700",
-        "severity": "HIGH",
-        "date": "2026-12-10",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "SCMBANKER - Analysis of PowerShell Toolkit",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-f-98c000",
+        "id": "VT-f-a401b6",
         "severity": "CRITICAL",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_ReversedString_Oct19_1\nRULE_TYPE: THOR APT Scanner's rule set only \ud83d\udd28...",
+        "desc": "[b]Original filename[/b] : a401b6af5f4edeb1e51c6b6781751bd43e46f4d504313222dd57ca5dae2599bc\n\nComment added on 2026-12-12...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-acf09b",
+        "id": "VT-f-e205eb",
         "severity": "CRITICAL",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Reversed_Function_Strings\nRULE_TYPE: THOR APT Scanner's rule set onl...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_LNK_SuspiciousCommands_Jan23_1\nRULE_TYPE: THOR APT Scanner's rule se...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-551a6f",
+        "id": "VT-f-b3c6ae",
         "severity": "CRITICAL",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_Inverted_Windows_Binary_Jul26\nRULE_TYPE: THOR APT Scanner's r...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_PUPKIN_Malware_Oct22\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-904b43",
+        "id": "VT-f-0ff1e7",
         "severity": "CRITICAL",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetProcAddress_Mar19\nRULE_TYPE: THOR APT Scanner's rule set ...",
+        "desc": "[b]Original filename[/b] : 0ff1e78dff13462bbb8c8fd59ab0df9381e280cf231d93ad25351054caaa90a3\n\nComment added on 2026-12-12...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-e8405e",
+        "id": "VT-f-e312c1",
         "severity": "CRITICAL",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetProcAddress_Mar19\nRULE_TYPE: THOR APT Scanner's rule set ...",
+        "desc": "**File Info:**\n\n**Filename:**\n2026-12-11_d6ad53b398343fd2734c63f84768a7fd_elex_remcos_wannacry\n\n**Threat Score:**\n10/10\n...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-5c8eca",
+        "id": "VT-f-bfacf3",
         "severity": "CRITICAL",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: APT_MAL_CN_Sparkle_Payload_May19_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nR...",
+        "desc": "[b]Original filename (SHA256)[/b] : bfacf309b56360f303022813c8a876fb1f324362e8dc280336808a14fe70aa56\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-e6c205",
+        "id": "VT-f-5829a5",
         "severity": "CRITICAL",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_Reversed_String_Mar15\nRULE_TYPE: THOR APT Scanner's rule set ...",
+        "desc": "[b]Original filename[/b] : 5829a5bc4aa9ec1a2f381b6339774067aaa78cdd73e00ac46feaff019883e809\n\nComment added on 2026-12-12...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-f00eec",
+        "id": "VT-f-48a96e",
         "severity": "CRITICAL",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetProcAddress_Mar19\nRULE_TYPE: THOR APT Scanner's rule set ...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_LNK_SuspiciousCommands_Jan23_1\nRULE_TYPE: THOR APT Scanner's rule se...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-12974b",
+        "id": "VT-f-4a5bc1",
         "severity": "CRITICAL",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_Reversed_MSDOS_Stub_Jun20_1\nRULE_TYPE: THOR APT Scanner's rul...",
+        "desc": "VMRay Analysis Verdict: Malicious\n\nThreat Name: SilverFox\nClassification: Trojan\n\nAnalysis Report: https://www.vmray.com...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-e8405e",
+        "id": "VT-i-38.60.",
         "severity": "CRITICAL",
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_Inverted_Commonly_Abused_Path_Jul26\nRULE_TYPE: THOR APT Scann...",
+        "desc": "Malicious",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
