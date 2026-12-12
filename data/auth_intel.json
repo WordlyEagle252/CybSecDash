@@ -1,5 +1,32 @@
 [
     {
+        "id": "OTX-6af5e214",
+        "severity": "HIGH",
+        "date": "2026-12-12",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "ScreenConnect Attack: SCKit Turns Remote Support Into an Attack Platform",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6af5c972",
+        "severity": "HIGH",
+        "date": "2026-12-12",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "PHP2Shell Exploitation on Check Point Gateway",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6af5a58a",
+        "severity": "HIGH",
+        "date": "2026-12-12",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "How AI Revived a Stalled Attack on a U.S. Retailer",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6af52586",
         "severity": "HIGH",
         "date": "2026-12-12",
@@ -63,120 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b1ab7ec",
-        "severity": "HIGH",
-        "date": "2026-12-11",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "NemesIIS (CVE-2026-142748): Active RCE Exploitation of Microsoft IIS",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b1aee31",
-        "severity": "HIGH",
-        "date": "2026-12-11",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Overview of the Microsoft IIS ASP.NET vulnerability (CVE-2026-142748)",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b1aee31",
-        "severity": "HIGH",
-        "date": "2026-12-11",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-f-a401b6",
+        "id": "VT-f-3ffe95",
         "severity": "CRITICAL",
         "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : a401b6af5f4edeb1e51c6b6781751bd43e46f4d504313222dd57ca5dae2599bc\n\nComment added on 2026-12-12...",
+        "desc": "[b]Original filename (SHA256)[/b] : 3ffe95023f7ad7ddf836dfbab2dc73885848131685ee41eb8494b2287b576a62\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-e205eb",
+        "id": "VT-f-039bdd",
         "severity": "CRITICAL",
         "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_LNK_SuspiciousCommands_Jan23_1\nRULE_TYPE: THOR APT Scanner's rule se...",
+        "desc": "[b]Original filename (SHA256)[/b] : 039bdd7594ad5b621856c83e73c1d53520d11a62eb2602c6343be338b055bb3a\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-b3c6ae",
+        "id": "VT-f-903507",
         "severity": "CRITICAL",
         "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_PUPKIN_Malware_Oct22\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: ...",
+        "desc": "[b]Original filename[/b] : 90350734acbc9058a45744dab0bccfecfcb049ecf8d1f9476a3d4f926b92121d\n\nComment added on 2026-12-12...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-0ff1e7",
+        "id": "VT-f-1fb16c",
         "severity": "CRITICAL",
         "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 0ff1e78dff13462bbb8c8fd59ab0df9381e280cf231d93ad25351054caaa90a3\n\nComment added on 2026-12-12...",
+        "desc": "[SentinelQuickPuma3b13#02f26820] Auto-scanned by VT Sentinel for OpenClaw",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-e312c1",
+        "id": "VT-f-43cdba",
         "severity": "CRITICAL",
         "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**File Info:**\n\n**Filename:**\n2026-12-11_d6ad53b398343fd2734c63f84768a7fd_elex_remcos_wannacry\n\n**Threat Score:**\n10/10\n...",
+        "desc": "SandGuard Analysis Report\n\n    Score Final: 90/200\n    Level: HIGH\n\n    Machine Learning: 0.87/1\n\n    Name: unknown\n    ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-bfacf3",
+        "id": "VT-f-902922",
         "severity": "CRITICAL",
         "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : bfacf309b56360f303022813c8a876fb1f324362e8dc280336808a14fe70aa56\n\nComment added on 2...",
+        "desc": "[b]Original filename[/b] : 902922fd7e688ea1b5230ee03ae863897eea790298ac8d35d923c9f92208226b\n\nComment added on 2026-12-12...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-5829a5",
+        "id": "VT-f-230079",
         "severity": "CRITICAL",
         "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 5829a5bc4aa9ec1a2f381b6339774067aaa78cdd73e00ac46feaff019883e809\n\nComment added on 2026-12-12...",
+        "desc": "**File Info:**\n\n**Filename:**\n2026-12-11_451d8e22fad68baf801be79a94709ffa_amadey_coinminer_elex_smoke-loader_stop\n\n**Thr...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-48a96e",
+        "id": "VT-d-accoun",
         "severity": "CRITICAL",
         "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_LNK_SuspiciousCommands_Jan23_1\nRULE_TYPE: THOR APT Scanner's rule se...",
+        "desc": "This domain was flagged as suspicious by Cybereinforce Threat Intelligence.",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-4a5bc1",
+        "id": "VT-f-a5c15b",
         "severity": "CRITICAL",
         "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "VMRay Analysis Verdict: Malicious\n\nThreat Name: SilverFox\nClassification: Trojan\n\nAnalysis Report: https://www.vmray.com...",
+        "desc": "[b]Original filename[/b] : a5c15b88f7db11b777a3dd57249d37369c91817338847ad40928eb61df623912\n\nComment added on 2026-12-12...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-i-38.60.",
+        "id": "VT-d-fortun",
         "severity": "CRITICAL",
         "date": "2026-12-12",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Malicious",
+        "desc": "This domain was flagged as suspicious by Cybereinforce Threat Intelligence.",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
