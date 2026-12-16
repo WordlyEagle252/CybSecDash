@@ -1,5 +1,50 @@
 [
     {
+        "id": "OTX-6b2133ad",
+        "severity": "HIGH",
+        "date": "2026-12-15",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "A Look Inside an Offensive Agentic Platform",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b2133ae",
+        "severity": "HIGH",
+        "date": "2026-12-15",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Machine Speed: AI-Assisted Attacks in the Wild - How attackers are using AI to run intrusions, build malware, and go after AI tools and credentials",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b214b7a",
+        "severity": "HIGH",
+        "date": "2026-12-15",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b214b8d",
+        "severity": "HIGH",
+        "date": "2026-12-15",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Threat Bulletin: Additional NemesIIS Detection Signals",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-57813bab",
+        "severity": "HIGH",
+        "date": "2026-12-15",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "RESURRECTION OF THE EVIL MINER",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6b1d5417",
         "severity": "HIGH",
         "date": "2026-12-15",
@@ -45,138 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b1ffbf6",
-        "severity": "HIGH",
-        "date": "2026-12-15",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Hostile Harbor Phishing Kit: Scripted Account Takeover",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b2037f9",
-        "severity": "HIGH",
-        "date": "2026-12-15",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b2072d0",
-        "severity": "HIGH",
-        "date": "2026-12-15",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b2072d0",
-        "severity": "HIGH",
-        "date": "2026-12-15",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "100 New Google Impersonation Domains Flagged as They Are Set Up",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b20b826",
-        "severity": "HIGH",
-        "date": "2026-12-15",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "ChatPanel RAT: From a Discord Lure to Modular JavaScript Execution",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-f-3d0301",
+        "id": "VT-f-04528d",
         "severity": "CRITICAL",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "VMRay Analysis Verdict: Malicious\n\nThreat Names: XMRig.A, XMRig\nClassifications: Miner, PUA\n\nAnalysis Report: https://ww...",
+        "desc": "[b]Original filename (SHA256)[/b] : 04528df05bfded7eb04832e1c45dd8e127a79c9503a6710740d3f88ffc166f1c\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-d95024",
+        "id": "VT-d-fi-v2.",
         "severity": "CRITICAL",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : d9502479880076dfcd23d4e111d43b3f06adc1e2fae0a8c01286ddaa50c52e5d\n\nComment added on 2...",
+        "desc": "Phishing trading platform. Fake CoW Protocol, CoW Swap clone subdomains with wallet-connect drain on a held name. AVOID....",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-40960f",
+        "id": "VT-f-5a6308",
         "severity": "CRITICAL",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: EXPL_NemesIIS_Marker_Dec26\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_GravityRAT_Jan26\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: http...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-40960f",
+        "id": "VT-f-b00fb2",
         "severity": "CRITICAL",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: EXPL_NemesIIS_CVE_2026_142748_Request_Dec26_1\nRULE_TYPE: Community \ud83d\udc65\nRULE...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_GravityRAT_Jan26\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: http...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-dc11b7",
+        "id": "VT-f-6fa982",
         "severity": "CRITICAL",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : dc11b7aecbfb0027de838da07d4ec968f5b935092779823092ce49e40cd95be7\n\nComment added on 2...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: PUA_ConnectWise_ScreenConnect_Mar23\nRULE_TYPE: VALHALLA rule feed only \u26a1\n...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-dcbf28",
+        "id": "VT-f-eeefdc",
         "severity": "CRITICAL",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "VMRay Analysis Verdict: Malicious\n\nThreat Name: GravityRAT\nClassifications: Backdoor, Ransomware, Spyware\n\nAnalysis Repo...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: APT_MAL_CN_Sparkle_Payload_May19_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nR...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-2e99a1",
+        "id": "VT-f-cd3a3a",
         "severity": "CRITICAL",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : 2e99a1bfa3eccc300ed2e942162a369dd95b970865ab0d8cd55a26d0f29415c1\n\nComment added on 2...",
+        "desc": "[b]Original filename (SHA256)[/b] : cd3a3af40a7f9578c88cbf3358233282480030d81b704dcc01d128c99da425ae\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-90a43e",
+        "id": "VT-f-29f405",
         "severity": "CRITICAL",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxp://110.186.229.135:42394/i\n**Threat:** malware_download\n**Host Country:** China\n*...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_GravityRAT_Jan26\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: http...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-4f87a4",
+        "id": "VT-f-a315b0",
         "severity": "CRITICAL",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : 4f87a4ac846478c14ede03d864f94211e10416aa613fde113ea952c0ebc9c0b1\n\nComment added on 2...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_GravityRAT_Jan26\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: http...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-cea20c",
+        "id": "VT-i-201.46",
         "severity": "CRITICAL",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : cea20c60179ad055df50b157d97ecf5d2347fa29d79e07695006e65a3b7687e1\n\nComment added on 2...",
+        "desc": "Malicious activity observed by our SOC sensors between 2026-12-16 04:19 and 2026-12-16 05:41 UTC: 5 events \u2014 web vulnera...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
