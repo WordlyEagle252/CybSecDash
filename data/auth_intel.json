@@ -1,5 +1,14 @@
 [
     {
+        "id": "OTX-6afbacf1",
+        "severity": "HIGH",
+        "date": "2026-12-17",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6afb7163",
         "severity": "HIGH",
         "date": "2026-12-16",
@@ -81,102 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b224a4b",
-        "severity": "HIGH",
-        "date": "2026-12-16",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "NemesIIS Aftermath: Attacker Activity Seen Agentlessly",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-f-c04b0a",
+        "id": "VT-d-amazon",
         "severity": "CRITICAL",
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : c04b0aed73c7b9367b825fe50557f17a8ff459d73c19659050852864d8812da7\n\nComment added on 2026-12-17...",
+        "desc": "This domain was detected as malicious by Cybereinforce Threat Intelligence.",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-3e8211",
+        "id": "VT-d-youtub",
         "severity": "CRITICAL",
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : 3e821143c9513330302d655fd2b192b20c565b465292d0a13ff2a69645753f3e\n\nComment added on 2...",
+        "desc": "This domain was detected as malicious by Cybereinforce Threat Intelligence.",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-7d07b3",
+        "id": "VT-d-cardin",
         "severity": "CRITICAL",
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: CobalStrike_agent_exe\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: htt...",
+        "desc": "This domain was detected as malicious by Cybereinforce Threat Intelligence.",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-379282",
+        "id": "VT-d-debtne",
         "severity": "CRITICAL",
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Malware_QA_vqgk\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https://github.com/Neo2...",
+        "desc": "This domain was detected as malicious by Cybereinforce Threat Intelligence.",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-379282",
+        "id": "VT-f-489fcf",
         "severity": "CRITICAL",
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: HKTL_CobaltStrike_3_Beacons_XOR_Marker_Apr21_1\nRULE_TYPE: VALHALLA rule f...",
+        "desc": "VMRay Analysis Verdict: Malicious\n\nThreat Names: Etherhiding, Remus\nClassification: Spyware\n\nAnalysis Report: https://ww...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-7d07b3",
+        "id": "VT-f-6a0791",
         "severity": "CRITICAL",
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: HKTL_CobaltStrike_Beacon_Oct21_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRUL...",
+        "desc": "**File Info:**\n\n**Filename:**\nsun52.agency_nano.exe\n\n**Threat Score:**\n10/10\n\n**Family:**\n\u2022 nanocore\n\n**C2:**\n\u2022 hxxp://s...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-379282",
+        "id": "VT-f-1ff7cc",
         "severity": "CRITICAL",
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_CobaltStrike_inMemory_Rule\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_...",
+        "desc": "**File Info:**\n\n**Filename:**\n2026-12-16_e3457e0378ead87ecfdc6893b95e2146_elex_wannacry\n\n**Threat Score:**\n10/10\n\n**Fami...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-36708e",
+        "id": "VT-f-39480e",
         "severity": "CRITICAL",
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetCurrentThreadId\nRULE_TYPE: THOR APT Scanner's rule set on...",
+        "desc": "[b]Original filename[/b] : 39480e81e317c5194bbd7216262139710f6a84253a15a3bc8675d143c9ea6ecd\n\nComment added on 2026-12-17...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-7d07b3",
+        "id": "VT-f-d363be",
         "severity": "CRITICAL",
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_CobaltStrike_inMemory_Rule\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_...",
+        "desc": "**File Info:**\n\n**Filename:**\n2026-12-16_e368d036e505400b4035a1cb105a87d0_akira_glassworm_icedid_luca-stealer_ngrbot_njr...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-36708e",
+        "id": "VT-f-8646a2",
         "severity": "CRITICAL",
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetLongPathNameA\nRULE_TYPE: THOR APT Scanner's rule set only...",
+        "desc": "[b]Original filename (SHA256)[/b] : 8646a2da1558b4c69e5f463d92c8d161403a3431d050a15993c247c5c1f05faf\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
