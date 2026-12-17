@@ -1,5 +1,59 @@
 [
     {
+        "id": "OTX-6b23a911",
+        "severity": "HIGH",
+        "date": "2026-12-17",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "GhostWaves and GHOSTBLADE: How Coruna and DarkSword Evolved into Multi-Chain iOS Delivery Hubs",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b23dd06",
+        "severity": "HIGH",
+        "date": "2026-12-17",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Cracks in the Armor: Inside the WhiteArmor Ransomware Affiliate Panel",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b23dd07",
+        "severity": "HIGH",
+        "date": "2026-12-17",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "WA Extractor and WA Sync: Inside a large-scale WhatsApp account-theft operation in Asia Pacific",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b23de71",
+        "severity": "HIGH",
+        "date": "2026-12-17",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Shellpanel: GitHub CI Hijacked to Exploit CVE-2026-41940",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b23de71",
+        "severity": "HIGH",
+        "date": "2026-12-17",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "FortiWeb CVE-2026-142383 Exploited Days After Disclosure",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b23de72",
+        "severity": "HIGH",
+        "date": "2026-12-17",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "From Cobalt Strike hunting for BeaconBeagle to Emperador ransomware",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6afc357e",
         "severity": "HIGH",
         "date": "2026-12-17",
@@ -36,97 +90,7 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b224a68",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Beware of phishing emails being circulated to disguise themselves as requests to verify shipping documents related to maritime transport",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b22aaf2",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Operation Fake Badge: From GitHub-Hosted Lures to Remote Access Infrastructure",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b2398cf",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Traces Left by NemesIIS Attack on IIS Servers: 7,366 Webshells, Suspicious w3wp.exe Execution Increased Up to 31 Times",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b226f67",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "COBA autumn campaign against Ukraine",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b226f69",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Killing Me Softly: TA393 Hackers-for-Hire Cultivate Gulf Targets for Credential Phishing",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b239fb5",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Iran-Linked Hackers Target Israeli Defense-Linked Firm With RandReaper UEFI Wiper",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-d-hi88ca",
-        "severity": "CRITICAL",
-        "date": "2026-12-17",
-        "product": "Endpoint / System Artifact",
-        "source": "VirusTotal",
-        "desc": "**IOC found on ThreatFox**\n\n**IOC:** hi88casino.top\n**IOC Type:** domain\n**Threat Type:** botnet_cc\n**Malware:** AsyncRA...",
-        "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
-    },
-    {
-        "id": "VT-f-208cc7",
-        "severity": "CRITICAL",
-        "date": "2026-12-17",
-        "product": "Endpoint / System Artifact",
-        "source": "VirusTotal",
-        "desc": "**File Info:**\n\n**Filename:**\n2026-12-16_c1a15b1f367362dbd9643d20d83958aa_elex_strictor_wannacry\n\n**Threat Score:**\n10/1...",
-        "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
-    },
-    {
-        "id": "VT-d-c2.hi8",
-        "severity": "CRITICAL",
-        "date": "2026-12-17",
-        "product": "Endpoint / System Artifact",
-        "source": "VirusTotal",
-        "desc": "**IOC found on ThreatFox**\n\n**IOC:** c2.hi88casino.top\n**IOC Type:** domain\n**Threat Type:** botnet_cc\n**Malware:** Asyn...",
-        "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
-    },
-    {
-        "id": "VT-f-53d7bc",
-        "severity": "CRITICAL",
-        "date": "2026-12-17",
-        "product": "Endpoint / System Artifact",
-        "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetCurrentThreadId\nRULE_TYPE: THOR APT Scanner's rule set on...",
-        "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
-    },
-    {
-        "id": "VT-f-53d7bc",
+        "id": "VT-f-c06d1e",
         "severity": "CRITICAL",
         "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
@@ -135,48 +99,84 @@
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-6cc5f2",
+        "id": "VT-f-08403d",
         "severity": "CRITICAL",
         "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetProcAddress_Mar19\nRULE_TYPE: THOR APT Scanner's rule set ...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Defender_Exclusion_Aug21\nRULE_TYPE: THOR APT Scanner's rule set only...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-950cf0",
+        "id": "VT-f-c06d1e",
         "severity": "CRITICAL",
         "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Suspicious_Javascript_Running_Interpreter\nRULE_TYPE: VALHALLA rule feed o...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_Reversed_String_Mar15\nRULE_TYPE: THOR APT Scanner's rule set ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-53d7bc",
+        "id": "VT-f-08403d",
         "severity": "CRITICAL",
         "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetCurrentThreadId_Ext1_Aug20\nRULE_TYPE: THOR APT Scanner's ...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Schtask_SuspFolder_BAT_Mar21_1\nRULE_TYPE: THOR APT Scanner's rule se...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-d-backdo",
+        "id": "VT-f-5085fa",
         "severity": "CRITICAL",
         "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**IOC found on ThreatFox**\n\n**IOC:** backdoor.hi88casino.top\n**IOC Type:** domain\n**Threat Type:** botnet_cc\n**Malware:*...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Reversed_Function_Strings\nRULE_TYPE: THOR APT Scanner's rule set onl...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-6cc5f2",
+        "id": "VT-f-08403d",
         "severity": "CRITICAL",
         "date": "2026-12-17",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Reversed_String_TypicalMalware\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_SchTask_PowerShell_Creation\nRULE_TYPE: THOR APT Scanner's rule set o...",
+        "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
+    },
+    {
+        "id": "VT-f-edc946",
+        "severity": "CRITICAL",
+        "date": "2026-12-17",
+        "product": "Endpoint / System Artifact",
+        "source": "VirusTotal",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Nop_Padding_Obf_Nov26\nRULE_TYPE: THOR APT Scanner's rule set only \ud83d\udd28\n...",
+        "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
+    },
+    {
+        "id": "VT-f-20fe95",
+        "severity": "CRITICAL",
+        "date": "2026-12-17",
+        "product": "Endpoint / System Artifact",
+        "source": "VirusTotal",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Stealer_Indicators_Mar25\nRULE_TYPE: THOR APT Scanner's rule set only...",
+        "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
+    },
+    {
+        "id": "VT-f-5085fa",
+        "severity": "CRITICAL",
+        "date": "2026-12-17",
+        "product": "Endpoint / System Artifact",
+        "source": "VirusTotal",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_Reversed_String_Mar15\nRULE_TYPE: THOR APT Scanner's rule set ...",
+        "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
+    },
+    {
+        "id": "VT-f-08403d",
+        "severity": "CRITICAL",
+        "date": "2026-12-17",
+        "product": "Endpoint / System Artifact",
+        "source": "VirusTotal",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Schtasks_TaskName_Short\nRULE_TYPE: THOR APT Scanner's rule set only ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
