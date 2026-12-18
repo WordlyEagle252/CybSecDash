@@ -1,5 +1,86 @@
 [
     {
+        "id": "OTX-6b24e752",
+        "severity": "HIGH",
+        "date": "2026-12-18",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b241d5d",
+        "severity": "HIGH",
+        "date": "2026-12-18",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b241d5e",
+        "severity": "HIGH",
+        "date": "2026-12-18",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Operation WhiteArmor",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b241d5e",
+        "severity": "HIGH",
+        "date": "2026-12-18",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Analysis of Lazarus Fake Interview Campaign and Victim Fund Triage Platform",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b24583c",
+        "severity": "HIGH",
+        "date": "2026-12-18",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Exploited FortiWeb vulnerability enables persistent administrator access",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6afd5ef4",
+        "severity": "HIGH",
+        "date": "2026-12-18",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "MCH and Caishen: supply chain poisoning pushes iOS exploits",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6afd5c42",
+        "severity": "HIGH",
+        "date": "2026-12-18",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "US Logistics Cyber Threats: 3 Campaigns & Defense",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b24583e",
+        "severity": "HIGH",
+        "date": "2026-12-18",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Automated C2 Extraction For The Warden Information Stealer",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6afd5a8a",
+        "severity": "HIGH",
+        "date": "2026-12-18",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Hackers Exploit Critical ScreenConnect Flaw to Silently Run Malware on MSP Technicians' Computers",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6b23a911",
         "severity": "HIGH",
         "date": "2026-12-17",
@@ -9,174 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b23dd06",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Cracks in the Armor: Inside the WhiteArmor Ransomware Affiliate Panel",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b23dd07",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "WA Extractor and WA Sync: Inside a large-scale WhatsApp account-theft operation in Asia Pacific",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b23de71",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Shellpanel: GitHub CI Hijacked to Exploit CVE-2026-41940",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b23de71",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "FortiWeb CVE-2026-142383 Exploited Days After Disclosure",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b23de72",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "From Cobalt Strike hunting for BeaconBeagle to Emperador ransomware",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6afc357e",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Detected Exploitation of CVE-2026-90436 against Atlassian Confluence Data Center, N-able N-central also Exploited",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6afc3511",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Lotuslite V2: The Evolution of Mustang Panda's .NET Backdoor",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6afc3457",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "XaocMail ClickFix Campaign Drops Phantom53 and HavoX Across Latin America, Asia, and Europe",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6afc3385",
-        "severity": "HIGH",
-        "date": "2026-12-17",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Operation ShadowCloud: initial infection and the GitDoor backdoor",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-f-6f8905",
+        "id": "VT-f-e1585b",
         "severity": "CRITICAL",
         "date": "2026-12-18",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : 6f89054ff532676d96b776665e57312d555cb7003a2d53f792941a19869b13ac\n\nComment added on 2...",
+        "desc": "[b]Original filename (SHA256)[/b] : e1585bce9e3a8b532996739219d3a7aff1ffb86b20f033d9d2dd57674f0e79a8\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-bfce2e",
+        "id": "VT-u-a11de4",
         "severity": "CRITICAL",
         "date": "2026-12-18",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : bfce2e4cbbbf68b8088cf33bd1fb05d45b48c5f63f680f80e5c318bfc5ae553c\n\nComment added on 2026-12-18...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/muhammad-fiaz/uuid/refs/heads/main/docs/init\n**Thre...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-4aae4b",
+        "id": "VT-f-a12b85",
         "severity": "CRITICAL",
         "date": "2026-12-18",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 4aae4be37e20e008d6ee4641b17b51e0786c3b8bb2af7df052a9a0e8ed9c1301\n\nComment added on 2026-12-18...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: WEBSHELL_Encoded_Payloads_Dec24_6\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRU...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-7c7722",
+        "id": "VT-f-8141c5",
         "severity": "CRITICAL",
         "date": "2026-12-18",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Public Mosaic first saw this VShell sample on 2026-11-06 UTC, served by a host in its archive.\nhttps://publicmosaic.com/...",
+        "desc": "This file was found in Malshare and can be downloaded from here: https://malshare.com/sample.php?action=detail&hash=e13d...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-81df0e",
+        "id": "VT-u-dc5aba",
         "severity": "CRITICAL",
         "date": "2026-12-18",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : 81df0ec53def7634ea4a0092345408e6fd57401dfbe94c8a2d28c41bed8ec58b\n\nComment added on 2...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/muhammad-fiaz/buildx.zig/refs/heads/main/docs/init\n...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-2a429b",
+        "id": "VT-f-1875bb",
         "severity": "CRITICAL",
         "date": "2026-12-18",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 2a429bf3ec412f5c40f1ea31dee14209a645b1d5919cb9f32c9a5d60885b44cd\n\nComment added on 2026-12-18...",
+        "desc": "[b]Original filename (SHA256)[/b] : 1875bb82892cfa56631872b314a82975695e2579e0dd8802c52af51c0c60527f\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-558996",
+        "id": "VT-f-fd57f4",
         "severity": "CRITICAL",
         "date": "2026-12-18",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/Mayank-Bharti/Online_Judge_Project/refs/heads/main/...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_Browser_Stealer_Dec25_2\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LIN...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-2019d9",
+        "id": "VT-f-8f2237",
         "severity": "CRITICAL",
         "date": "2026-12-18",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 2019d939b39b8e6080fdaca9d459b72dd82b8c94981ed7d475ae1f039ffa724c\n\nComment added on 2026-12-18...",
+        "desc": "[b]Original filename (SHA256)[/b] : 8f2237bf80e149c253f81fb96b15a30ee6a077fdaeee8b76a106b1d7c7cac851\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-7fbb9a",
+        "id": "VT-d-areyan",
         "severity": "CRITICAL",
         "date": "2026-12-18",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : 7fbb9a4b2bbfbf05ced01bf664c149cafb6cdac3290c22e6b140d852bbcf1f76\n\nComment added on 2...",
+        "desc": "**IOC found on ThreatFox**\n\n**IOC:** areyangroup.com\n**IOC Type:** domain\n**Threat Type:** payload_delivery\n**Malware:**...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-4c8cd4",
+        "id": "VT-d-arezoo",
         "severity": "CRITICAL",
         "date": "2026-12-18",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Public Mosaic first saw this VShell sample on 2026-11-25 UTC, served by a host in its archive.\nhttps://publicmosaic.com/...",
+        "desc": "**IOC found on ThreatFox**\n\n**IOC:** arezooletafat.com\n**IOC Type:** domain\n**Threat Type:** payload_delivery\n**Malware:...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
