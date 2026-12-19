@@ -1,5 +1,23 @@
 [
     {
+        "id": "OTX-6afeb29a",
+        "severity": "HIGH",
+        "date": "2026-12-19",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6afeb20f",
+        "severity": "HIGH",
+        "date": "2026-12-19",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6afe6182",
         "severity": "HIGH",
         "date": "2026-12-19",
@@ -72,111 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b241d5d",
-        "severity": "HIGH",
-        "date": "2026-12-18",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b241d5e",
-        "severity": "HIGH",
-        "date": "2026-12-18",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Operation WhiteArmor",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-f-9876cc",
+        "id": "VT-u-faa169",
         "severity": "CRITICAL",
         "date": "2026-12-19",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : 9876ccb9fbd9351879d0a681d4d1fa04abedb624540359a3a543e80b5ee7b1a6\n\nComment added on 2...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/Danisxxx/Ultroid/refs/heads/main/pyUltroid/Software...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-502788",
+        "id": "VT-u-8d9c89",
         "severity": "CRITICAL",
         "date": "2026-12-19",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 502788c6665eaaf4edac070f8f4d18c9c93397d6b853bb80d6ad04161c9362a7\n\nComment added on 2026-12-19...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/mohamed-magdy-1/ecommerce-assessment/refs/heads/mai...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-92d9a9",
+        "id": "VT-u-075b9e",
         "severity": "CRITICAL",
         "date": "2026-12-19",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 92d9a9a9f18d219865329ce3d99c9d626eb0bd300b1552b82bc6bf9395ca9409\n\nComment added on 2026-12-19...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/Sumedha/mirror-samples/refs/heads/master/TimelyMock...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-be1963",
+        "id": "VT-f-f3c26c",
         "severity": "CRITICAL",
         "date": "2026-12-19",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : be1963add274b4c1d20cb537cc915e5a82d3749a969040b0f3c7efb9e20d7d8d\n\nComment added on 2...",
+        "desc": "[b]Original filename (SHA256)[/b] : f3c26c2827c2ceea1f9bd3ebb145056c5b0e865a1c2ff3fca47b2f1cc22a6bb1\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-f0ca4f",
+        "id": "VT-f-1e9097",
         "severity": "CRITICAL",
         "date": "2026-12-19",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : f0ca4fdccd91951730cedcbe4a7ad15bfdc220971708b2c30c9b816e11d0a548\n\nComment added on 2...",
+        "desc": "**File found on MalwareBazaar**\n\n**File Name (as uploaded):** Personal Wealth Growth Plan.pdf.exe\n**File Type:** exe\n**R...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-i-180.18",
+        "id": "VT-f-75eb1a",
         "severity": "CRITICAL",
         "date": "2026-12-19",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Attacked honeypots: logged in to an SSH decoy with a guessed password, ran commands in the decoy shell, uploaded a file ...",
+        "desc": "VMRay Analysis Verdict: Malicious\n\nThreat Names: XMRig.A, XMRig\nClassifications: Miner, PUA\n\nAnalysis Report: https://ww...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-c31d37",
+        "id": "VT-f-fa8f9f",
         "severity": "CRITICAL",
         "date": "2026-12-19",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : c31d377e4bc55e93f577f151b5ec40cc730a7075e657f9e0b302204e2dc0c2ad\n\nComment added on 2026-12-19...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_AsyncRAT_Jan23\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: https:...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-2bb918",
+        "id": "VT-u-f86719",
         "severity": "CRITICAL",
         "date": "2026-12-19",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "\ud83d\udd0d ScanMalware.com AI Security Verdict: MODERATE_RISK - Risk: 5/10\n\nView full report: https://scanmalware.com/scan/ac91f8...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/Coderkreet/devika/refs/heads/main/ui/Software_3.3.z...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-b401d9",
+        "id": "VT-u-30aa47",
         "severity": "CRITICAL",
         "date": "2026-12-19",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_WEBSHELL_ASPX_DLL_Indicators_Feb23_2\nRULE_TYPE: VALHALLA rule feed o...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/Saurabh-212800/GSM-GPS-Simulation-on-Proteus/refs/h...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-0c9fae",
+        "id": "VT-u-b5862e",
         "severity": "CRITICAL",
         "date": "2026-12-19",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 0c9fae177fa4c76a714d56ee9bab8866d6aa629c4a4467602200102a115b154a\n\nComment added on 2026-12-19...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/mpathroliya/sort/refs/heads/master/doc/Software-v2....",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
