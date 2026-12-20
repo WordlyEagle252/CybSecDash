@@ -1,5 +1,14 @@
 [
     {
+        "id": "OTX-6b001df5",
+        "severity": "HIGH",
+        "date": "2026-12-20",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Inside the 'Party' Panel: How Fraudsters Rent Android Banking Trojans to Target Indian Bank Customers",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6afd6e9a",
         "severity": "HIGH",
         "date": "2026-12-20",
@@ -81,102 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6afdaa42",
-        "severity": "HIGH",
-        "date": "2026-12-18",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Bazuka: The Fraud Framework That Can Do It All",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-f-da7d62",
+        "id": "VT-f-fe2be1",
         "severity": "CRITICAL",
         "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: HKTL_PS1_Loader_Mar21_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: h...",
+        "desc": "[b]Original filename (SHA256)[/b] : fe2be1ed78c1c204bde0440514b542df2f352e9070ac35d4b4e3448d544e35b8\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-da7d62",
+        "id": "VT-f-d056e3",
         "severity": "CRITICAL",
         "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_PS1_Loader_Indicators_Aug23\nRULE_TYPE: THOR APT Scanner's rule set o...",
+        "desc": "#malware #EvilQuest\n[b]VT Collection:[/b] https://www.virustotal.com/gui/collection/f4c1ed9095a5408ccc9e4182052b98e6dc8a...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-c72b0d",
+        "id": "VT-f-e20b59",
         "severity": "CRITICAL",
         "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Typical_Malware_String_Transforms\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https...",
+        "desc": "VMRay Analysis Verdict: Malicious\n\nThreat Name: Builders2700\nClassifications: Virus, Wiper, Worm\n\nAnalysis Report: https...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-e85b55",
+        "id": "VT-f-7363ce",
         "severity": "CRITICAL",
         "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Typical_Malware_String_Transforms\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https...",
+        "desc": "#malware #EvilQuest\n[b]VT Collection:[/b] https://www.virustotal.com/gui/collection/f4c1ed9095a5408ccc9e4182052b98e6dc8a...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-e0b55b",
+        "id": "VT-f-edf026",
         "severity": "CRITICAL",
         "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Typical_Malware_String_Transforms\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https...",
+        "desc": "#malware #EvilQuest\n[b]VT Collection:[/b] https://www.virustotal.com/gui/collection/f4c1ed9095a5408ccc9e4182052b98e6dc8a...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-3010c5",
+        "id": "VT-f-10a475",
         "severity": "CRITICAL",
         "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/Hiren1720/portfolio/refs/heads/master/.vscode/inl\n*...",
+        "desc": "[b]Original filename (SHA256)[/b] : 10a4758fff6bd743383f70280436edc2d7fbb3be4874733f0088a4a89e2aa86c\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-97025e",
+        "id": "VT-f-6006bc",
         "severity": "CRITICAL",
         "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/mahek395/hyper-router/refs/heads/main/.vscode/ink\n*...",
+        "desc": "#malware #EvilQuest\n[b]VT Collection:[/b] https://www.virustotal.com/gui/collection/f4c1ed9095a5408ccc9e4182052b98e6dc8a...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-b12d1f",
+        "id": "VT-f-903e06",
         "severity": "CRITICAL",
         "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: CobaltStrike_C2_Encoded_XOR_Config_Indicator\nRULE_TYPE: Community \ud83d\udc65\nRULE_...",
+        "desc": "ELF DIGEST non-profit Sandbox:\n\n\n Analysis Report: https://elfdigest.com/brief/903e0617683709ee8f50c92205e25023c78e5f8cc...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-b12d1f",
+        "id": "VT-f-1cde63",
         "severity": "CRITICAL",
         "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: CobalStrike_agent_exe\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: htt...",
+        "desc": "[b]Original filename (SHA256)[/b] : 1cde63b399a947b334411c37dc2ef013d45ee0f1cff98d164e69b9e04cdc993c\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-ea40ef",
+        "id": "VT-i-62.106",
         "severity": "CRITICAL",
         "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Typical_Malware_String_Transforms\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https...",
+        "desc": "C2 Dashboard ",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
