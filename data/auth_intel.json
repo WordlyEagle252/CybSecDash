@@ -1,5 +1,14 @@
 [
     {
+        "id": "OTX-6afd6e9a",
+        "severity": "HIGH",
+        "date": "2026-12-20",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Unsolicited audits: how AuditTeam masks ransomware",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6aff569e",
         "severity": "HIGH",
         "date": "2026-12-19",
@@ -81,102 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b24583d",
-        "severity": "HIGH",
-        "date": "2026-12-18",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Agentic AI Behavioural Residue",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-f-fef01f",
+        "id": "VT-f-da7d62",
         "severity": "CRITICAL",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_Reversed_MSDOS_Stub_Jun20_1\nRULE_TYPE: THOR APT Scanner's rul...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: HKTL_PS1_Loader_Mar21_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: h...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-fad200",
+        "id": "VT-f-da7d62",
         "severity": "CRITICAL",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_Visel_Sample_May18_1\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https://github...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_PS1_Loader_Indicators_Aug23\nRULE_TYPE: THOR APT Scanner's rule set o...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-83160a",
+        "id": "VT-f-c72b0d",
         "severity": "CRITICAL",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_Inverted_Commonly_Abused_Path_Jul26\nRULE_TYPE: THOR APT Scann...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Typical_Malware_String_Transforms\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-fef01f",
+        "id": "VT-f-e85b55",
         "severity": "CRITICAL",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_Inverted_Commonly_Abused_Path_Jul26\nRULE_TYPE: THOR APT Scann...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Typical_Malware_String_Transforms\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-83160a",
+        "id": "VT-f-e0b55b",
         "severity": "CRITICAL",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_GetCurrentThreadId\nRULE_TYPE: THOR APT Scanner's rule set on...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Typical_Malware_String_Transforms\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-89aae7",
+        "id": "VT-u-3010c5",
         "severity": "CRITICAL",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_PowerShell_Policies_Sep21_1\nRULE_TYPE: THOR APT Scanner's ru...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/Hiren1720/portfolio/refs/heads/master/.vscode/inl\n*...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-99a434",
+        "id": "VT-u-97025e",
         "severity": "CRITICAL",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Nop_Padding_Obf_Nov26\nRULE_TYPE: THOR APT Scanner's rule set only \ud83d\udd28\n...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/mahek395/hyper-router/refs/heads/main/.vscode/ink\n*...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-fd1839",
+        "id": "VT-f-b12d1f",
         "severity": "CRITICAL",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "#malware #DonutLoader\n[b]VT Collection:[/b] https://www.virustotal.com/gui/collection/4fa321be2270060c7e7ca455a1d5c979b8...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: CobaltStrike_C2_Encoded_XOR_Config_Indicator\nRULE_TYPE: Community \ud83d\udc65\nRULE_...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-aa9021",
+        "id": "VT-f-b12d1f",
         "severity": "CRITICAL",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "#malware #AgentTesla\n[b]VT Collection:[/b] https://www.virustotal.com/gui/collection/0d757f885f9a5a94e382e8a6d0a2371659a...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: CobalStrike_agent_exe\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: htt...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-d171e7",
+        "id": "VT-f-ea40ef",
         "severity": "CRITICAL",
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "#malware #DonutLoader\n[b]VT Collection:[/b] https://www.virustotal.com/gui/collection/4fa321be2270060c7e7ca455a1d5c979b8...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Typical_Malware_String_Transforms\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
