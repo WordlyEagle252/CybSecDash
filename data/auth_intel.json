@@ -1,5 +1,14 @@
 [
     {
+        "id": "OTX-6b0114de",
+        "severity": "HIGH",
+        "date": "2026-12-21",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Inside a Gentlemen Ransomware-Linked Intrusion",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6b005592",
         "severity": "HIGH",
         "date": "2026-12-20",
@@ -81,102 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6afeb20f",
-        "severity": "HIGH",
-        "date": "2026-12-19",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "PHP2Shell Exploited by AI Agents from Day One: Inside a Credential-Harvesting Campaign",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-f-c801a7",
+        "id": "VT-u-2c103e",
         "severity": "CRITICAL",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : c801a7676fc546c7cbf661843c9d96731b8e81a0e1167ef9c4b972d54d16b685\n\nComment added on 2...",
+        "desc": "\ud83d\udd0d ScanMalware.com AI Security Verdict: LOW_RISK - Risk: 2/10\n\nView full report: https://scanmalware.com/scan/2fc0bb38-b0...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-025a25",
+        "id": "VT-f-782ad7",
         "severity": "CRITICAL",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_Browser_Stealer_Dec25_2\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LIN...",
+        "desc": "[b]Original filename (SHA256)[/b] : 782ad771287e409be9655ca3d635f3940e8a5d4f76625db89ce48364e2eb8925\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-b7ff33",
+        "id": "VT-f-8a1c83",
         "severity": "CRITICAL",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: HKTL_Disable_Tamper_Protection_Jul24\nRULE_TYPE: VALHALLA rule feed only \u26a1...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_PUPKIN_Malware_Oct22\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-025a25",
+        "id": "VT-f-5b9a6c",
         "severity": "CRITICAL",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_ChromElevator_Injector_Aug26\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRUL...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_Driver_Tonecinc_Idmtdisys_Internetdownloadmanager_2C1B\nRULE_TYPE: VAL...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-b7ff33",
+        "id": "VT-f-bc138f",
         "severity": "CRITICAL",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: HKTL_Gen_Pattern_Rust_Feb25\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LIN...",
+        "desc": "[b]Original filename (SHA256)[/b] : bc138fb99766e84b7fc40a449617907320a0a382f2c956065c71a77a7cb93d81\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-025a25",
+        "id": "VT-f-bf7c41",
         "severity": "CRITICAL",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_HKTL_Hacktool_Strings_Oct21_1\nRULE_TYPE: THOR APT Scanner's rule set...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Sofacy_Jan18_1_PE_Info_Anomaly\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-5fc077",
+        "id": "VT-f-6383ef",
         "severity": "CRITICAL",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 5fc077b6614ba1e93f4c85f4f1b705adf1950a56b9a8c39da55293e16e5d3fba\n\nComment added on 2026-12-20...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: HKTL_LNX_gsocket_netcat_Apr21\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_L...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-189a8b",
+        "id": "VT-f-bf7c41",
         "severity": "CRITICAL",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : 189a8bd67bdeb855efafa670a01ed373c01b348e494a471100553ed6a91e49db\n\nComment added on 2...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_MS_Copyright\nRULE_TYPE: THOR APT Scanner's rule set only \ud83d\udd28\nRULE_LINK...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-5eeab6",
+        "id": "VT-f-058682",
         "severity": "CRITICAL",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 5eeab61f4b6cdd934a90e252c3cda5e2d4fc56da2a55d6caf2829acd2f9e2962\n\nComment added on 2026-12-20...",
+        "desc": "#malware #EvilQuest\n[b]VT Collection:[/b] https://www.virustotal.com/gui/collection/f4c1ed9095a5408ccc9e4182052b98e6dc8a...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-c4db90",
+        "id": "VT-f-99f344",
         "severity": "CRITICAL",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : c4db903e75cd274484e2b88b87bb649952a169fc8d5ea39d74f1b1731fc68722\n\nComment added on 2...",
+        "desc": "#malware #EvilQuest\n[b]VT Collection:[/b] https://www.virustotal.com/gui/collection/f4c1ed9095a5408ccc9e4182052b98e6dc8a...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
