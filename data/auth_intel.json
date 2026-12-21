@@ -1,5 +1,86 @@
 [
     {
+        "id": "OTX-6b293593",
+        "severity": "HIGH",
+        "date": "2026-12-21",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b256106",
+        "severity": "HIGH",
+        "date": "2026-12-21",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Gophish at Global Scale: Tracing a Multi-Continent Phishing Campaign",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b28f4fa",
+        "severity": "HIGH",
+        "date": "2026-12-21",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b290e67",
+        "severity": "HIGH",
+        "date": "2026-12-21",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b290f4a",
+        "severity": "HIGH",
+        "date": "2026-12-21",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b254c6f",
+        "severity": "HIGH",
+        "date": "2026-12-21",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "ClickFix to SnappyClient: Trojanized OutlineVPN Client and Three Signed Binaries",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b259c41",
+        "severity": "HIGH",
+        "date": "2026-12-21",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b25d7d9",
+        "severity": "HIGH",
+        "date": "2026-12-21",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "WebRTC card skimmer targets furniture stores through RenCommerce's CDN",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b254df4",
+        "severity": "HIGH",
+        "date": "2026-12-21",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6b0114de",
         "severity": "HIGH",
         "date": "2026-12-21",
@@ -9,174 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b005592",
-        "severity": "HIGH",
-        "date": "2026-12-20",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "October 2026 APT Attack Trends Report (Domestic)",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b0043f8",
-        "severity": "HIGH",
-        "date": "2026-12-20",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Uncovered and Disrupted BADBOX 3.0, the Largest Ad Fraud Operation by Bid Volume Ever Publicly Disclosed",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b000387",
-        "severity": "HIGH",
-        "date": "2026-12-20",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "N0N Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b0041b6",
-        "severity": "HIGH",
-        "date": "2026-12-20",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6aff1974",
-        "severity": "HIGH",
-        "date": "2026-12-20",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "US Bank, IRS, and Social Security Logins Stolen by a Russian-Speaking Operation",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b001df5",
-        "severity": "HIGH",
-        "date": "2026-12-20",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Inside the 'Party' Panel: How Fraudsters Rent Android Banking Trojans to Target Indian Bank Customers",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6afd6e9a",
-        "severity": "HIGH",
-        "date": "2026-12-20",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Unsolicited audits: how AuditTeam masks ransomware",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6aff569e",
-        "severity": "HIGH",
-        "date": "2026-12-19",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "ARMORY CASTLE Exploits vSphere",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6afeb29a",
-        "severity": "HIGH",
-        "date": "2026-12-19",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-u-2c103e",
+        "id": "VT-f-d64e2d",
         "severity": "CRITICAL",
         "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "\ud83d\udd0d ScanMalware.com AI Security Verdict: LOW_RISK - Risk: 2/10\n\nView full report: https://scanmalware.com/scan/2fc0bb38-b0...",
+        "desc": "[b]Original filename (SHA256)[/b] : d64e2d7e524a2b03237a981d2d1a4662a24c18e711134919471248bda47a6417\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-782ad7",
+        "id": "VT-f-9ac5af",
         "severity": "CRITICAL",
         "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : 782ad771287e409be9655ca3d635f3940e8a5d4f76625db89ce48364e2eb8925\n\nComment added on 2...",
+        "desc": "**File Info:**\n\n**Filename:**\nLampone.exe\n\n**Threat Score:**\n10/10\n\n**Family:**\n\u2022 xmrig\n\n**File Report:**\nhttps://jaffac...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-8a1c83",
+        "id": "VT-f-ce930a",
         "severity": "CRITICAL",
         "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_PUPKIN_Malware_Oct22\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: ...",
+        "desc": "**File Info:**\n\n**Filename:**\n2026-12-20_3449a630ac8d79a9e1b789fad7bb4dd4_adload_evilquest_rekoobe\n\n**Threat Score:**\n10...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-5b9a6c",
+        "id": "VT-f-5f227d",
         "severity": "CRITICAL",
         "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_Driver_Tonecinc_Idmtdisys_Internetdownloadmanager_2C1B\nRULE_TYPE: VAL...",
+        "desc": "**File Info:**\n\n**Filename:**\ntest.exe\n\n**Threat Score:**\n10/10\n\n**Family:**\n\u2022 xworm\n\n**C2:**\n\u2022 172.104.241.168:42995\n\n*...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-bc138f",
+        "id": "VT-f-92cc5f",
         "severity": "CRITICAL",
         "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : bc138fb99766e84b7fc40a449617907320a0a382f2c956065c71a77a7cb93d81\n\nComment added on 2...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_ScheduledTask_Name\nRULE_TYPE: THOR APT Scanner's rule set only \ud83d\udd28\nRUL...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-bf7c41",
+        "id": "VT-f-5538c7",
         "severity": "CRITICAL",
         "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Sofacy_Jan18_1_PE_Info_Anomaly\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_...",
+        "desc": "VMRay Analysis Verdict: Malicious\n\nThreat Name: Mirai\nClassifications: Bot, Downloader\n\nAnalysis Report: https://www.vmr...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-6383ef",
+        "id": "VT-f-92cc5f",
         "severity": "CRITICAL",
         "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: HKTL_LNX_gsocket_netcat_Apr21\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_L...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_PE_Scheduled_Task_JS_Pattern_May25\nRULE_TYPE: THOR APT Scanner's rul...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-bf7c41",
+        "id": "VT-f-098914",
         "severity": "CRITICAL",
         "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_MS_Copyright\nRULE_TYPE: THOR APT Scanner's rule set only \ud83d\udd28\nRULE_LINK...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_ChromElevator_Injector_Aug26\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRUL...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-058682",
+        "id": "VT-f-771ee8",
         "severity": "CRITICAL",
         "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "#malware #EvilQuest\n[b]VT Collection:[/b] https://www.virustotal.com/gui/collection/f4c1ed9095a5408ccc9e4182052b98e6dc8a...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_PS1_Cmdlet_Defender_Exclusion_Apr21_1\nRULE_TYPE: THOR APT Scanner's ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-99f344",
+        "id": "VT-f-b8889e",
         "severity": "CRITICAL",
         "date": "2026-12-21",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "#malware #EvilQuest\n[b]VT Collection:[/b] https://www.virustotal.com/gui/collection/f4c1ed9095a5408ccc9e4182052b98e6dc8a...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_ELF_Process_Check_Oct26\nRULE_TYPE: THOR APT Scanner's rule set only ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
