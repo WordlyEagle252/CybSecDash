@@ -1,5 +1,23 @@
 [
     {
+        "id": "OTX-6b239fb5",
+        "severity": "HIGH",
+        "date": "2026-12-22",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Iran-Linked Hackers Target Israeli Defense-Linked Firm With RandReaper UEFI Wiper",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b2a668d",
+        "severity": "HIGH",
+        "date": "2026-12-22",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Autonomous AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6b29309c",
         "severity": "HIGH",
         "date": "2026-12-22",
@@ -72,111 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b290e67",
-        "severity": "HIGH",
-        "date": "2026-12-21",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b290f4a",
-        "severity": "HIGH",
-        "date": "2026-12-21",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-f-a2f17d",
+        "id": "VT-u-7150a1",
         "severity": "CRITICAL",
         "date": "2026-12-22",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : a2f17dff4e2819d5d591d83be302b26c08b43be9fc64061fc22a63d3068f2feb\n\nComment added on 2...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/Tr3-G/tr3pay/refs/heads/main/admin/init\n**Threat:**...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-89240c",
+        "id": "VT-f-f50710",
         "severity": "CRITICAL",
         "date": "2026-12-22",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Stealer_Indicators_Mar25\nRULE_TYPE: THOR APT Scanner's rule set only...",
+        "desc": "[b]Original filename (SHA256)[/b] : f5071076cbf5851c7aea386ed0a6d024e9f37db861c599fc798a012b0314a2bc\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-36ebf6",
+        "id": "VT-i-103.25",
         "severity": "CRITICAL",
         "date": "2026-12-22",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_ELF_LNX_UPX_Compressed_File_Dec18\nRULE_TYPE: THOR APT Scanner's rule...",
+        "desc": "File hashes (files from this IP)\n34e22edd2350543f4b621924eb1bff7bffdd2ab7f7ddd30f57b01e7afb78b69c Malicious\nhttps://thre...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-89240c",
+        "id": "VT-f-59776c",
         "severity": "CRITICAL",
         "date": "2026-12-22",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_ScheduledTask_Name\nRULE_TYPE: THOR APT Scanner's rule set only \ud83d\udd28\nRUL...",
+        "desc": "[b]Original filename[/b] : 59776cb2418faf2a48b65b20785c26fdb70fd3ea2a9fea11b593890e3495081e\n\nComment added on 2026-12-22...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-0f06b9",
+        "id": "VT-f-c1a9b5",
         "severity": "CRITICAL",
         "date": "2026-12-22",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Protector_Themida_Packed_Samples_Mar21_1\nRULE_TYPE: THOR APT Scanner...",
+        "desc": "[b]Original filename (SHA256)[/b] : c1a9b5f287fdc5baca496dfb36e8f9ca6bf57fc242f44d06bc2fa21232e6bef4\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-fe9782",
+        "id": "VT-f-ddc7bb",
         "severity": "CRITICAL",
         "date": "2026-12-22",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Monero_Mining_Pools_Oct21\nRULE_TYPE: THOR APT Scanner's rule set onl...",
+        "desc": "**File Info:**\n\n**Filename:**\n2026-12-21_e4ca05da2a1cc6ad074419b1f072ea9f_elex_glassworm_wannacry\n\n**Threat Score:**\n10/...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-060c21",
+        "id": "VT-f-f1e64e",
         "severity": "CRITICAL",
         "date": "2026-12-22",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_SmartScreen_Binary_Ref_Nov24\nRULE_TYPE: THOR APT Scanner's rule set ...",
+        "desc": "VMRay Analysis Verdict: Malicious\n\nThreat Name: ValleyRAT\nClassifications: Backdoor, Injector\n\nAnalysis Report: https://...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-1ef68f",
+        "id": "VT-f-850648",
         "severity": "CRITICAL",
         "date": "2026-12-22",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**Malware Family Detected On MalwareBazaar**\n\n**Filename (as uploaded):** Binary.XQ9j4fJB\n**Family/Signature:** FunSteal...",
+        "desc": "[b]Original filename (SHA256)[/b] : 850648b76773bd95c48ecb504de4df0b8535c32a373b2503d51b4a71673420fb\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-4e8bd8",
+        "id": "VT-f-596a5b",
         "severity": "CRITICAL",
         "date": "2026-12-22",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/RensithUdara/ecommerce_app/refs/heads/main/android/...",
+        "desc": "[b]Original filename[/b] : 596a5b664346559b38220623d93413a08aa870f81556c71507692ab6a1a73bdd\n\nComment added on 2026-12-22...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-d10091",
+        "id": "VT-f-c792cb",
         "severity": "CRITICAL",
         "date": "2026-12-22",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/khanmashab1/Prayer-Mode/refs/heads/main/init\n**Thre...",
+        "desc": "[b]Original filename (SHA256)[/b] : c792cba38cd7aedc0891181706a0069a263b4ccc925ebb7ab0e26577a3907722\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
