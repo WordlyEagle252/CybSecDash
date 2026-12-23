@@ -1,5 +1,68 @@
 [
     {
+        "id": "OTX-6b00587c",
+        "severity": "HIGH",
+        "date": "2026-12-23",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "An AI-Augmented Cybercrime Operation",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b2b9557",
+        "severity": "HIGH",
+        "date": "2026-12-23",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Supply Chain Attack Targeting PyMilvus Python SDK Introduces Credential Stealer",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b2a9c04",
+        "severity": "HIGH",
+        "date": "2026-12-23",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ \"top rated\" malicious skills to deliver a Windows infostealer",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b2aa09f",
+        "severity": "HIGH",
+        "date": "2026-12-23",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "MOTT.ADB Botnet: Inside a Multi-Architecture Android Botnet Leveraging Exposed ADB Services for Mass Device Compromise and DDoS Operations",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b2b5d6d",
+        "severity": "HIGH",
+        "date": "2026-12-23",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "QuickFetch supply chain attacks hit DigiCert and Barnes & Noble",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b2b8ec2",
+        "severity": "HIGH",
+        "date": "2026-12-23",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Hunting Coruna and DarkSword iOS exploit pages by what they leave in the browser",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b03f0de",
+        "severity": "HIGH",
+        "date": "2026-12-23",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Rotating Storefronts: Inside a Fake-Shop Network Gearing Up for Black Friday 2026",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6b046f70",
         "severity": "HIGH",
         "date": "2026-12-23",
@@ -27,156 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b29309c",
-        "severity": "HIGH",
-        "date": "2026-12-22",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Inside a new InstallFix campaign delivered via Bing search",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b29309d",
-        "severity": "HIGH",
-        "date": "2026-12-22",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "CryRaster: A Four-Stage npm Attack That Drops a Windows RAT",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b29ab28",
-        "severity": "HIGH",
-        "date": "2026-12-22",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Hunting for Agentic Offensive Frameworks",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b29ed5a",
-        "severity": "HIGH",
-        "date": "2026-12-22",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748)",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6aec9f2e",
-        "severity": "HIGH",
-        "date": "2026-12-21",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "New Lindnor Backdoor and Glut of Security Killers Used in Ransomware Attack on U.S. Org",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b293593",
-        "severity": "HIGH",
-        "date": "2026-12-21",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b256106",
-        "severity": "HIGH",
-        "date": "2026-12-21",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Gophish at Global Scale: Tracing a Multi-Continent Phishing Campaign",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-u-af7582",
+        "id": "VT-f-a6f955",
         "severity": "CRITICAL",
         "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/vuenice/pagination/refs/heads/master/.vscode/inq\n**...",
+        "desc": "Captured by a honeypot (cowrie).\nFirst seen 2026-12-23 13:09 UTC, last seen 2026-12-23 13:09 UTC, 1 time.\nFilename: a6f9...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-953a75",
+        "id": "VT-f-81f22a",
         "severity": "CRITICAL",
         "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**File Info:**\n\n**Filename:**\n2026-12-21_2b6a44a5116571f5847458f11a055e8a_elex_wannacry\n\n**Threat Score:**\n10/10\n\n**Fami...",
+        "desc": "[b]Original filename (SHA256)[/b] : 81f22ab5a7ef825f34fb29ab521572604610e574604a786b8a0fb0abfbedc7ca\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-8d1ece",
+        "id": "VT-u-3ae7ba",
         "severity": "CRITICAL",
         "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "WannaCry (DLL) captured in the wild on 2026-12-23. ReversingLabs: Win32.Ransomware.WannaCry. YARA: WannaCry_Ransomware, ...",
+        "desc": "\ud83d\udd0d ScanMalware.com AI Security Verdict: LOW_RISK - Risk: 3/10\n\nView full report: https://scanmalware.com/scan/e5667e97-cb...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-c517bf",
+        "id": "VT-f-d9ba2f",
         "severity": "CRITICAL",
         "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**File Info:**\n\n**Filename:**\n2026-12-21_2c06bf82e76df3978b406fb0b9753242_amadey_cobalt-strike_coinminer_glassworm_poet-...",
+        "desc": "[b]Original filename (SHA256)[/b] : d9ba2f8c4f835bdf912c35796ea6b8e9f7bc7b0eb5bbe055786c834c83c75dc3\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-cd5be2",
+        "id": "VT-f-2009ec",
         "severity": "CRITICAL",
         "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**File Info:**\n\n**Filename:**\n2026-12-18_9e4496b4027af3a80a335bedbecb775c_cobalt-strike_icedid_luca-stealer_njrat_sataco...",
+        "desc": "[b]Original filename[/b] : 2009ec7a56575e4ebd00641f9b80417564cc2354fde09f585990947d3a05cd17\n\nComment added on 2026-12-23...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-1d0ea8",
+        "id": "VT-f-052b82",
         "severity": "CRITICAL",
         "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/vuenice/tags/refs/heads/master/.vscode/inq\n**Threat...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_NET_LimeCrypter_RunPE_Jan24\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-e8cf2b",
+        "id": "VT-u-01bcd8",
         "severity": "CRITICAL",
         "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "This file has been found on centralBox:\n- First seen across vendors: **2025-03-05**\n- Threat score: **100/100** (Potenti...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxp://43.130.240.4:9700/linux\n**Threat:** malware_download\n**Host Country:** Japan\n*...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-4ed1cd",
+        "id": "VT-f-4d8b96",
         "severity": "CRITICAL",
         "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/crowdbotics-dev/wild-mode-1427/refs/heads/master/ba...",
+        "desc": "[b]Original filename (SHA256)[/b] : 4d8b967c02c794b191ecc22b6cfe2d86992c8235c484c498c1e2d86109ddb325\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-62aa63",
+        "id": "VT-u-7d39ce",
         "severity": "CRITICAL",
         "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/sadeeshaChiran/currency_converter_v1/refs/heads/mai...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://nextgenmparivahan26.duckdns.org/download.php\n**Threat:** malware_download\n**H...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-d-fuasxs",
+        "id": "VT-u-7aa866",
         "severity": "CRITICAL",
         "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Synthient classification: Proxyware.SoftZero. Inactive Tier 2 proxyware infrastructure; last confirmed active 2026-12-22...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxp://79.124.40.86:18086/b.sh\n**Threat:** malware_download\n**Host Country:** Bulgari...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
