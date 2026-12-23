@@ -1,5 +1,14 @@
 [
     {
+        "id": "OTX-6b046f70",
+        "severity": "HIGH",
+        "date": "2026-12-23",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "From Phishing Email to Azalea Agent: Uncovering a Multi-Stage Attack on Ukrainian Government Bodies",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6b239fb5",
         "severity": "HIGH",
         "date": "2026-12-22",
@@ -81,102 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b28f4fa",
-        "severity": "HIGH",
-        "date": "2026-12-21",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-u-7150a1",
+        "id": "VT-u-af7582",
         "severity": "CRITICAL",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/Tr3-G/tr3pay/refs/heads/main/admin/init\n**Threat:**...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/vuenice/pagination/refs/heads/master/.vscode/inq\n**...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-f50710",
+        "id": "VT-f-953a75",
         "severity": "CRITICAL",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : f5071076cbf5851c7aea386ed0a6d024e9f37db861c599fc798a012b0314a2bc\n\nComment added on 2...",
+        "desc": "**File Info:**\n\n**Filename:**\n2026-12-21_2b6a44a5116571f5847458f11a055e8a_elex_wannacry\n\n**Threat Score:**\n10/10\n\n**Fami...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-i-103.25",
+        "id": "VT-f-8d1ece",
         "severity": "CRITICAL",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "File hashes (files from this IP)\n34e22edd2350543f4b621924eb1bff7bffdd2ab7f7ddd30f57b01e7afb78b69c Malicious\nhttps://thre...",
+        "desc": "WannaCry (DLL) captured in the wild on 2026-12-23. ReversingLabs: Win32.Ransomware.WannaCry. YARA: WannaCry_Ransomware, ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-59776c",
+        "id": "VT-f-c517bf",
         "severity": "CRITICAL",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 59776cb2418faf2a48b65b20785c26fdb70fd3ea2a9fea11b593890e3495081e\n\nComment added on 2026-12-22...",
+        "desc": "**File Info:**\n\n**Filename:**\n2026-12-21_2c06bf82e76df3978b406fb0b9753242_amadey_cobalt-strike_coinminer_glassworm_poet-...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-c1a9b5",
+        "id": "VT-f-cd5be2",
         "severity": "CRITICAL",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : c1a9b5f287fdc5baca496dfb36e8f9ca6bf57fc242f44d06bc2fa21232e6bef4\n\nComment added on 2...",
+        "desc": "**File Info:**\n\n**Filename:**\n2026-12-18_9e4496b4027af3a80a335bedbecb775c_cobalt-strike_icedid_luca-stealer_njrat_sataco...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-ddc7bb",
+        "id": "VT-u-1d0ea8",
         "severity": "CRITICAL",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**File Info:**\n\n**Filename:**\n2026-12-21_e4ca05da2a1cc6ad074419b1f072ea9f_elex_glassworm_wannacry\n\n**Threat Score:**\n10/...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/vuenice/tags/refs/heads/master/.vscode/inq\n**Threat...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-f1e64e",
+        "id": "VT-f-e8cf2b",
         "severity": "CRITICAL",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "VMRay Analysis Verdict: Malicious\n\nThreat Name: ValleyRAT\nClassifications: Backdoor, Injector\n\nAnalysis Report: https://...",
+        "desc": "This file has been found on centralBox:\n- First seen across vendors: **2025-03-05**\n- Threat score: **100/100** (Potenti...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-850648",
+        "id": "VT-u-4ed1cd",
         "severity": "CRITICAL",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : 850648b76773bd95c48ecb504de4df0b8535c32a373b2503d51b4a71673420fb\n\nComment added on 2...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/crowdbotics-dev/wild-mode-1427/refs/heads/master/ba...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-596a5b",
+        "id": "VT-u-62aa63",
         "severity": "CRITICAL",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 596a5b664346559b38220623d93413a08aa870f81556c71507692ab6a1a73bdd\n\nComment added on 2026-12-22...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/sadeeshaChiran/currency_converter_v1/refs/heads/mai...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-c792cb",
+        "id": "VT-d-fuasxs",
         "severity": "CRITICAL",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : c792cba38cd7aedc0891181706a0069a263b4ccc925ebb7ab0e26577a3907722\n\nComment added on 2...",
+        "desc": "Synthient classification: Proxyware.SoftZero. Inactive Tier 2 proxyware infrastructure; last confirmed active 2026-12-22...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
