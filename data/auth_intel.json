@@ -90,93 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "VT-f-667f58",
+        "id": "VT-i-208.91",
         "severity": "CRITICAL",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_Salat_Stealer_Jan26\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: h...",
+        "desc": "This is fortiguard IP \"208.91.112.55\"  \nRef article : https://community.fortinet.com/fortigate-3/troubleshooting-tip-end...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-8df65f",
+        "id": "VT-f-97a835",
         "severity": "CRITICAL",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Netsh_WLAN_Password_Dump_Jul26\nRULE_TYPE: THOR APT Scanner's rule se...",
+        "desc": "[b]Original filename (SHA256)[/b] : 97a83545dc45e0aa54e4dff0c8cbe7d81d20f2173d6085fb7c820df2975e2aae\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-9227eb",
+        "id": "VT-f-dfa399",
         "severity": "CRITICAL",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 9227eb38b2eb2c3154b9fd9b5693f6d157723208688b3b648f65c31fc7063d0f\n\nComment added on 2026-12-23...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: EXPL_RCE_React_Server_CVE_2025_55182_POC_Dec25\nRULE_TYPE: Community \ud83d\udc65\nRUL...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-192133",
+        "id": "VT-f-6f950b",
         "severity": "CRITICAL",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/huzaifa-ameeer/Thinkboard/refs/heads/main/frontend/...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: WEBSHELL_JSP_Nov21_1\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https://github.com...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-308dd1",
+        "id": "VT-f-dfa399",
         "severity": "CRITICAL",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/UserAshwini/flutter_xo/refs/heads/main/.vscode/inl\n...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: EXPL_CVE_2020_5902_F5_BIG_IP_ExploitCode_Jun20\nRULE_TYPE: VALHALLA rule f...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-8df65f",
+        "id": "VT-f-6f950b",
         "severity": "CRITICAL",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Antivirus_Evasion_Jan26\nRULE_TYPE: THOR APT Scanner's rule set only ...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: EXPL_RCE_React_Server_CVE_2025_55182_POC_Dec25\nRULE_TYPE: Community \ud83d\udc65\nRUL...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-c9a707",
+        "id": "VT-f-aa79ce",
         "severity": "CRITICAL",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: HKTL_PS1_Loader_Characteristics_Sep25_2\nRULE_TYPE: VALHALLA rule feed onl...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: WEBSHELL_JSP_Nov21_1\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https://github.com...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-92a20b",
+        "id": "VT-f-005dd8",
         "severity": "CRITICAL",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Unsigned_GoogleUpdate\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https://gith...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: WEBSHELL_JSP_Nov21_1\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https://github.com...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-0e76ff",
+        "id": "VT-f-b3ecdc",
         "severity": "CRITICAL",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/Nouman475/Nouman475/refs/heads/main/public/fonts/fa...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: EXPL_RCE_React_Server_CVE_2025_55182_POC_Dec25\nRULE_TYPE: Community \ud83d\udc65\nRUL...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-046a24",
+        "id": "VT-f-06bfe6",
         "severity": "CRITICAL",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/odusina-adeyemi/node-pre-curriculum/refs/heads/main...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: EXPL_RCE_React_Server_CVE_2025_55182_POC_Dec25\nRULE_TYPE: Community \ud83d\udc65\nRUL...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
