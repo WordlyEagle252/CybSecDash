@@ -90,93 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "VT-f-657841",
+        "id": "VT-f-966d25",
         "severity": "CRITICAL",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 6578414d2b264b051964a2fe04bdaee7c29454f9440dde65ff43f2a7a32a48da\n\nComment added on 2026-12-25...",
+        "desc": "**File Info:**\n\n**Filename:**\ngreateasternvintage.com_nano.exe\n\n**Threat Score:**\n10/10\n\n**Family:**\n\u2022 nanocore\n\n**C2:**...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-a6df64",
+        "id": "VT-d-r21j22",
         "severity": "CRITICAL",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**File Info:**\n\n**Filename:**\n2026-12-24_1de39b77712e9983a2276e122f3c5707_elex_wannacry\n\n**Threat Score:**\n10/10\n\n**Fami...",
+        "desc": "This domain was flagged as suspicious by Cybereinforce Threat Intelligence.",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-836624",
+        "id": "VT-f-e84876",
         "severity": "CRITICAL",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : 8366240ff23494d7774d6e0f55c5374bc76361456d1a14f9b20d9b1842ba1255\n\nComment added on 2...",
+        "desc": "VMRay Analysis Verdict: Malicious\n\nThreat Name: Prometei\nClassification: Bot\n\nAnalysis Report: https://www.vmray.com/ana...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-473e74",
+        "id": "VT-f-209fa8",
         "severity": "CRITICAL",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: HKTL_Meterpreter_inMemory\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https://githu...",
+        "desc": "[b]Original filename (SHA256)[/b] : 209fa8f1a753a2dc77d9dc5ec7ddbe2738c6dada14a7c3987253776d059210d1\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-473e74",
+        "id": "VT-d-qzlr05",
         "severity": "CRITICAL",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: HKTL_KaynInject_Nov22_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: h...",
+        "desc": "This domain was flagged as suspicious by Cybereinforce Threat Intelligence.",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-473e74",
+        "id": "VT-d-qy8tfb",
         "severity": "CRITICAL",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: HKTL_MAL_Reflective_Loader_Sep20_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nR...",
+        "desc": "This domain was flagged as suspicious by Cybereinforce Threat Intelligence.",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-473e74",
+        "id": "VT-d-qwgqvj",
         "severity": "CRITICAL",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Hacktool_ProcessHider\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: htt...",
+        "desc": "This domain was flagged as suspicious by Cybereinforce Threat Intelligence.",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-473e74",
+        "id": "VT-i-47.237",
         "severity": "CRITICAL",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: ReflectiveLoader\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https://github.com/Neo...",
+        "desc": "**IOC found on ThreatFox**\n\n**IOC:** 47.237.134.209:443\n**IOC Type:** ip:port\n**Threat Type:** botnet_cc\n**Malware:** Un...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-acefd4",
+        "id": "VT-f-c0c31d",
         "severity": "CRITICAL",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : acefd4e6ff1545e641e97e04703d21327ff90679238dc9b624c6c368f0dad391\n\nComment added on 2...",
+        "desc": "**File Info:**\n\n**Filename:**\n2026-12-25_edaeda6b1b03ba50c4311597c348bf70_cobalt-strike_coinminer_glassworm_poet-rat_sli...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-656f21",
+        "id": "VT-u-2102be",
         "severity": "CRITICAL",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 656f213c841d916baa68ae24a58b3cc44c3a23dbaa1cba1a56b4cd47260705d9\n\nComment added on 2026-12-25...",
+        "desc": "**IOC found on ThreatFox**\n\n**IOC:** hxxp://125.42.123.116:47871/Mozi.m\n**IOC Type:** url\n**Threat Type:** payload_deliv...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
