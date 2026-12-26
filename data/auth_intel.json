@@ -90,93 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "VT-f-966d25",
+        "id": "VT-u-56f688",
         "severity": "CRITICAL",
         "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**File Info:**\n\n**Filename:**\ngreateasternvintage.com_nano.exe\n\n**Threat Score:**\n10/10\n\n**Family:**\n\u2022 nanocore\n\n**C2:**...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/codewithbandeali/EDA/refs/heads/main/.vscode/inl\n**...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-d-r21j22",
+        "id": "VT-u-98981f",
         "severity": "CRITICAL",
         "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "This domain was flagged as suspicious by Cybereinforce Threat Intelligence.",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/Nayem707/platform/refs/heads/develop/dev/import-too...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-e84876",
+        "id": "VT-f-9bbbbd",
         "severity": "CRITICAL",
         "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "VMRay Analysis Verdict: Malicious\n\nThreat Name: Prometei\nClassification: Bot\n\nAnalysis Report: https://www.vmray.com/ana...",
+        "desc": "[b]Original filename (SHA256)[/b] : 9bbbbd40349b697c5f2267356175b5ea4919c68650d52f20fda34336a978b5f5\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-209fa8",
+        "id": "VT-u-bb4b92",
         "severity": "CRITICAL",
         "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : 209fa8f1a753a2dc77d9dc5ec7ddbe2738c6dada14a7c3987253776d059210d1\n\nComment added on 2...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/Melforsy03/SMTP/refs/heads/master/.vscode/inl\n**Thr...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-d-qzlr05",
+        "id": "VT-u-0eff47",
         "severity": "CRITICAL",
         "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "This domain was flagged as suspicious by Cybereinforce Threat Intelligence.",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://www.dropbox.com/scl/fi/12erkfcnekuwgssp5omn0/Setup-Installer.zip?rlkey=rlxe1c...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-d-qy8tfb",
+        "id": "VT-u-35c7fb",
         "severity": "CRITICAL",
         "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "This domain was flagged as suspicious by Cybereinforce Threat Intelligence.",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/sandakirani/sandakirani/refs/heads/main/assets/publ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-d-qwgqvj",
+        "id": "VT-u-a1e81e",
         "severity": "CRITICAL",
         "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "This domain was flagged as suspicious by Cybereinforce Threat Intelligence.",
+        "desc": "\ud83d\udd0d ScanMalware.com AI Security Verdict: LEGITIMATE - Risk: 0/10\n\nView full report: https://scanmalware.com/scan/8722c61c-...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-i-47.237",
+        "id": "VT-i-103.23",
         "severity": "CRITICAL",
         "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**IOC found on ThreatFox**\n\n**IOC:** 47.237.134.209:443\n**IOC Type:** ip:port\n**Threat Type:** botnet_cc\n**Malware:** Un...",
+        "desc": "Synthient classification: Proxyware.Moonfoxen. Confirmed Tier 2 proxyware infrastructure. #proxyware https://synthient.c...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-c0c31d",
+        "id": "VT-u-2d7f0f",
         "severity": "CRITICAL",
         "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**File Info:**\n\n**Filename:**\n2026-12-25_edaeda6b1b03ba50c4311597c348bf70_cobalt-strike_coinminer_glassworm_poet-rat_sli...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxp://166.88.213.95:28080/wsa_diag.exe\n**Threat:** malware_download\n**Host Country:*...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-2102be",
+        "id": "VT-i-165.15",
         "severity": "CRITICAL",
         "date": "2026-12-26",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**IOC found on ThreatFox**\n\n**IOC:** hxxp://125.42.123.116:47871/Mozi.m\n**IOC Type:** url\n**Threat Type:** payload_deliv...",
+        "desc": "Synthient classification: Proxyware.Moonfoxen. Confirmed Tier 2 proxyware infrastructure. #proxyware https://synthient.c...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
