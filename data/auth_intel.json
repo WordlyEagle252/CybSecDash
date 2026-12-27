@@ -90,93 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "VT-i-23.229",
+        "id": "VT-u-8b45ba",
         "severity": "CRITICAL",
         "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Suspected Ares C2 server: 23[.]229[.]41[.]10 on port 63256.\n\nContext:\n- Detection: passive match in Shodan data, first s...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxp://81.42.249.132:5000/SER%20Costa%20Luz/03%2007%202026/info.zip\n**Threat:** malwa...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-d-lh-byb",
+        "id": "VT-f-7555e3",
         "severity": "CRITICAL",
         "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "This domain is a counterfeit/spoofing site used for malicious purposes. It is designed to steal login credentials and pe...",
+        "desc": "[b]Original filename (SHA256)[/b] : 7555e322550dd337aae815af9e22c2dc7359da23930c1ebdd59b6ff40a8522cf\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-3a699e",
+        "id": "VT-u-266e49",
         "severity": "CRITICAL",
         "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_Unknown_Loader_Mar20_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxp://81.42.249.132:5000/R-02-RADIOLE/22%2008%202026/info.zip\n**Threat:** malware_do...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-d3423c",
+        "id": "VT-d-au-oce",
         "severity": "CRITICAL",
         "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: HKTL_Defeat_Defender_Apr21_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LI...",
+        "desc": "Synthient proxyware classifications:\n- Proxyware.Hopmn: Inactive Tier 1 proxyware infrastructure; last confirmed active ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-7aa3e6",
+        "id": "VT-f-cb3506",
         "severity": "CRITICAL",
         "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "ELF DIGEST non-profit Sandbox:\n\n\n Analysis Report: https://elfdigest.com/brief/7aa3e6e88b8910b3bc09f8a9479d1615f43a69454...",
+        "desc": "[b]Original filename (SHA256)[/b] : cb3506e138d1910d630fa9970e9f7bafd1fe548290439d6ec381c8b46107d83d\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-i-69.5.1",
+        "id": "VT-i-185.17",
         "severity": "CRITICAL",
         "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Malicious activity observed by our SOC sensors between 2026-12-27 04:49 and 2026-12-27 04:58 UTC: 2 events \u2014 port scan (...",
+        "desc": "Attacked honeypots: logged in to an SSH decoy with a guessed password, ran commands in the decoy shell, guessed password...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-d2305b",
+        "id": "VT-f-795d55",
         "severity": "CRITICAL",
         "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_Visel_Sample_May18_1\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https://github...",
+        "desc": "[b]Original filename (SHA256)[/b] : 795d5567d047068f7906f556a01e888aeca43c94af416f1ce02fbbe6bdc7b0c6\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-d3b36c",
+        "id": "VT-f-f4dea2",
         "severity": "CRITICAL",
         "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_Unknown_Loader_Mar20_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK...",
+        "desc": "**File Info:**\n\n**Filename:**\n2026-12-27_0a6872240934517981eb3099052d22e7_cobalt-strike_coinminer_elex_icedid_njrat\n\n**T...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-i-23.236",
+        "id": "VT-f-fc5ff8",
         "severity": "CRITICAL",
         "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Suspected Ares C2 server: 23[.]236[.]166[.]114 on port 1973.\n\nContext:\n- Detection: passive match in Shodan data, first ...",
+        "desc": "[b]Original filename (SHA256)[/b] : fc5ff83da4136c4f32b4ab422fd1ffd1360e64f4a7ae324db222b08d1709f2f0\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-c5c938",
+        "id": "VT-i-193.14",
         "severity": "CRITICAL",
         "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Captured by a honeypot (cowrie over TFTP).\nFirst seen 2026-12-27 03:40 UTC, last seen 2026-12-27 03:40 UTC, 1 time.\nFile...",
+        "desc": "Synthient classification: Proxyware.ByteConnect. Confirmed Tier 2 proxyware infrastructure. #proxyware https://synthient...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
