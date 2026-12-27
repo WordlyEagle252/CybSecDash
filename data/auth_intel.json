@@ -90,93 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "VT-f-da3a5c",
+        "id": "VT-i-23.229",
         "severity": "CRITICAL",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_Reversed_String_Mar15\nRULE_TYPE: THOR APT Scanner's rule set ...",
+        "desc": "Suspected Ares C2 server: 23[.]229[.]41[.]10 on port 63256.\n\nContext:\n- Detection: passive match in Shodan data, first s...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-d-kotats",
+        "id": "VT-d-lh-byb",
         "severity": "CRITICAL",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**IOC found on ThreatFox**\n\n**IOC:** kotatsublog.net\n**IOC Type:** domain\n**Threat Type:** botnet_cc\n**Malware:** Unknow...",
+        "desc": "This domain is a counterfeit/spoofing site used for malicious purposes. It is designed to steal login credentials and pe...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-d54a6e",
+        "id": "VT-f-3a699e",
         "severity": "CRITICAL",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Reversed_String_TypicalMalware\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_Unknown_Loader_Mar20_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-73778e",
+        "id": "VT-f-d3423c",
         "severity": "CRITICAL",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_ScheduledTask_Name\nRULE_TYPE: THOR APT Scanner's rule set only \ud83d\udd28\nRUL...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: HKTL_Defeat_Defender_Apr21_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LI...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-7d78bc",
+        "id": "VT-f-7aa3e6",
         "severity": "CRITICAL",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Monero_Mining_Pools_Oct21\nRULE_TYPE: THOR APT Scanner's rule set onl...",
+        "desc": "ELF DIGEST non-profit Sandbox:\n\n\n Analysis Report: https://elfdigest.com/brief/7aa3e6e88b8910b3bc09f8a9479d1615f43a69454...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-da3a5c",
+        "id": "VT-i-69.5.1",
         "severity": "CRITICAL",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_Inverted_Commonly_Abused_Path_Jul26\nRULE_TYPE: THOR APT Scann...",
+        "desc": "Malicious activity observed by our SOC sensors between 2026-12-27 04:49 and 2026-12-27 04:58 UTC: 2 events \u2014 port scan (...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-1708b2",
+        "id": "VT-f-d2305b",
         "severity": "CRITICAL",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_PE_PasterBin_Raw_References_Nov21_1\nRULE_TYPE: THOR APT Scanner's ru...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_Visel_Sample_May18_1\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: https://github...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-da3a5c",
+        "id": "VT-f-d3b36c",
         "severity": "CRITICAL",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Reversed_Function_Strings\nRULE_TYPE: THOR APT Scanner's rule set onl...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_Unknown_Loader_Mar20_1\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-188aaf",
+        "id": "VT-i-23.236",
         "severity": "CRITICAL",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_NET_Reactor_JIT_Encryption_Feb25\nRULE_TYPE: THOR APT Scanner'...",
+        "desc": "Suspected Ares C2 server: 23[.]236[.]166[.]114 on port 1973.\n\nContext:\n- Detection: passive match in Shodan data, first ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-40c68c",
+        "id": "VT-f-c5c938",
         "severity": "CRITICAL",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Casing_Anomaly_ExpandEnv\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: ...",
+        "desc": "Captured by a honeypot (cowrie over TFTP).\nFirst seen 2026-12-27 03:40 UTC, last seen 2026-12-27 03:40 UTC, 1 time.\nFile...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
