@@ -90,93 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "VT-u-f16d7f",
+        "id": "VT-f-8069d3",
         "severity": "CRITICAL",
         "date": "2026-12-29",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/AnthonyMoutafian/logodesignsite/refs/heads/main/.vs...",
+        "desc": "Joe Sandbox Analysis: \n\t\t\t\nVerdict: MAL\nScore: 100/100\nThreat Name: Prometei\nDomains: c.root-servers.net qtjeqjrb.net nk...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-d79525",
+        "id": "VT-u-73d84d",
         "severity": "CRITICAL",
         "date": "2026-12-29",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_MS_Copyright\nRULE_TYPE: THOR APT Scanner's rule set only \ud83d\udd28\nRULE_LINK...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/Uwihanganyeobed/LaravelStepGuide/refs/heads/main/.v...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-ed2abf",
+        "id": "VT-f-bc9614",
         "severity": "CRITICAL",
         "date": "2026-12-29",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/AmitKuMaurya/buddy-mate/refs/heads/main/app/init\n**...",
+        "desc": "**File Info:**\n\n**Filename:**\n2026-12-28_acfce0479ba334f97ba063304f627041_amadey_elex_remcos_smoke-loader\n\n**Threat Scor...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-d79525",
+        "id": "VT-f-3c94c3",
         "severity": "CRITICAL",
         "date": "2026-12-29",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Sofacy_Jan18_1_PE_Info_Anomaly\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_...",
+        "desc": "[b]Original filename (SHA256)[/b] : 3c94c3b18507c81c673da4961644a40638552be2b822c9b01dcde1b7a9bea58f\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-6580e9",
+        "id": "VT-u-58f5e2",
         "severity": "CRITICAL",
         "date": "2026-12-29",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: WEBSHELL_ASP_ShellCode_Loader_May21_1\nRULE_TYPE: VALHALLA rule feed only ...",
+        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/nipuna20/igniteui-react-examples/refs/heads/vnext/s...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-23b0b9",
+        "id": "VT-f-2a095b",
         "severity": "CRITICAL",
         "date": "2026-12-29",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/deepaklaller1988/reactjs-projects-components/refs/h...",
+        "desc": "**Malware Family Detected On MalwareBazaar**\n\n**Filename (as uploaded):** splmpsl\n**Family/Signature:** Mirai\n**File Typ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-72d277",
+        "id": "VT-f-92930d",
         "severity": "CRITICAL",
         "date": "2026-12-29",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**File found on MalwareBazaar**\n\n**File Name (as uploaded):** 72d27745bebb09e14fb9ff606cd9186b524e23d7f221d9e64e836f42fe...",
+        "desc": "Joe Sandbox Analysis: \n\t\t\t\nVerdict: MAL\nScore: 100/100\nThreat Name: Echo Bot, Gafgyt, Mirai\nMalware Config: see the repo...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-9253d0",
+        "id": "VT-f-21dc60",
         "severity": "CRITICAL",
         "date": "2026-12-29",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/Jayashan00/Multi_Websites/refs/heads/main/mother-fr...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: ZxShell_Related_Malware_CN_Group_Jul17_2\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-0b4acb",
+        "id": "VT-f-dbbbd5",
         "severity": "CRITICAL",
         "date": "2026-12-29",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://raw.githubusercontent.com/tebidy1/DALILI-FRONTEND/refs/heads/main/public/font...",
+        "desc": "[b]Original filename (SHA256)[/b] : dbbbd51dc4cf34ba5f51e5598cd0caef6a82683637aacba27a1af65c6d5b05ea\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-e552c9",
+        "id": "VT-f-859228",
         "severity": "CRITICAL",
         "date": "2026-12-29",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : e552c95f6cb111860ad3dfa9594d81c9754738681e322c252040fe88186e81f8\n\nComment added on 2...",
+        "desc": "**File Info:**\n\n**Filename:**\n2026-12-28_ab161274c811891243f0762289db46cb_elex_hawkeye_maze_remcos\n\n**Threat Score:**\n9/...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
