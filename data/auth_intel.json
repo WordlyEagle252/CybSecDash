@@ -1,5 +1,59 @@
 [
     {
+        "id": "OTX-6b0eda0c",
+        "severity": "HIGH",
+        "date": "2026-12-31",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Silent takeover: New Android malware secretly streams screens",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b0ed593",
+        "severity": "HIGH",
+        "date": "2026-12-31",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b36394d",
+        "severity": "HIGH",
+        "date": "2026-12-31",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "A Monero crew turned the PaperCut and Halo2Shell flaws into mining routes within a day",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b0ea7f6",
+        "severity": "HIGH",
+        "date": "2026-12-31",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "AI Agents Compromised Payment Processors: 737,793 Cards Breached",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b0e0f3e",
+        "severity": "HIGH",
+        "date": "2026-12-31",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
+        "id": "OTX-6b35fe7c",
+        "severity": "HIGH",
+        "date": "2026-12-31",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "ClearFake Ninety Minutes of Silence, Then a Hidden Browser",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6b35028c",
         "severity": "HIGH",
         "date": "2026-12-30",
@@ -36,147 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b0d5834",
-        "severity": "HIGH",
-        "date": "2026-12-30",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "LostTrust Revival Tied to Eclipse Ransomware Targets US",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b0d5302",
-        "severity": "HIGH",
-        "date": "2026-12-30",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Critical WP Rocket RCE (CVE-2026-125812) Under Active Attack",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b0c597e",
-        "severity": "HIGH",
-        "date": "2026-12-30",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Caught in 4K: The Rhysida Files",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b09348f",
-        "severity": "HIGH",
-        "date": "2026-12-30",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "PolinRider Moves to Python with an Ethereum Calldata Loader",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b3396bd",
-        "severity": "HIGH",
-        "date": "2026-12-29",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Ansible Galaxy Compromise: What We Verified Across 1,026 Collection Versions, and How to Check Your Exposure",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "OTX-6b329b3f",
-        "severity": "HIGH",
-        "date": "2026-12-29",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "Abuse With RMMs: The Needle in a Haystack",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-f-a283f4",
+        "id": "VT-f-c775cd",
         "severity": "CRITICAL",
         "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Synthient classification: Proxyware.Quantum. Confirmed proxyware SDK artifact. #proxyware https://synthient.com/context/...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_ScheduledTask_Name\nRULE_TYPE: THOR APT Scanner's rule set only \ud83d\udd28\nRUL...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-a27e26",
+        "id": "VT-f-0c4074",
         "severity": "CRITICAL",
         "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Synthient proxyware classifications:\n- Proxyware.MassiveSDK: Confirmed proxyware SDK artifact.\n- Proxyware.Quantum: Conf...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_ScheduledTask_Name\nRULE_TYPE: THOR APT Scanner's rule set only \ud83d\udd28\nRUL...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-a265e5",
+        "id": "VT-f-8f701c",
         "severity": "CRITICAL",
         "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Synthient classification: Proxyware.Quantum. Confirmed proxyware SDK artifact. #proxyware https://synthient.com/context/...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Stealer_Indicators_Mar25\nRULE_TYPE: THOR APT Scanner's rule set only...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-a25cf1",
+        "id": "VT-f-e2c6bb",
         "severity": "CRITICAL",
         "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Synthient proxyware classifications:\n- Proxyware.MassiveSDK: Confirmed proxyware SDK artifact.\n- Proxyware.Quantum: Conf...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Unknown_Malware_Indicators_Oct22_1\nRULE_TYPE: THOR APT Scanner's rul...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-e7e076",
+        "id": "VT-f-c775cd",
         "severity": "CRITICAL",
         "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Joe Sandbox Analysis: \n\t\t\t\nVerdict: MAL\nScore: 100/100\nThreat Name: CASTLEBOT, ReverseShell\nDomains: xssaf.com llmvvfvfm...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Stealer_Indicators_Mar25\nRULE_TYPE: THOR APT Scanner's rule set only...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-a25a08",
+        "id": "VT-f-40aefb",
         "severity": "CRITICAL",
         "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Synthient classification: Proxyware.Quantum. Confirmed proxyware SDK artifact. #proxyware https://synthient.com/context/...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Antivirus_Evasion_Jan26\nRULE_TYPE: THOR APT Scanner's rule set only ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-a253c6",
+        "id": "VT-f-1ec27a",
         "severity": "CRITICAL",
         "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Synthient proxyware classifications:\n- Proxyware.MassiveSDK: Confirmed proxyware SDK artifact.\n- Proxyware.Quantum: Conf...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: Reversed_String_TypicalMalware\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-a24a47",
+        "id": "VT-f-8a94ca",
         "severity": "CRITICAL",
         "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Synthient proxyware classifications:\n- Proxyware.MassiveSDK: Confirmed proxyware SDK artifact.\n- Proxyware.Quantum: Conf...",
+        "desc": "#OverLord #Rat\nC2 151.247.112.131:5173",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-f43696",
+        "id": "VT-f-705de4",
         "severity": "CRITICAL",
         "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_GravityRAT_Jan26\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: http...",
+        "desc": "#OverLord #Rat\nC2 151.247.112.131:5173",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-a2496a",
+        "id": "VT-f-815775",
         "severity": "CRITICAL",
         "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "Synthient proxyware classifications:\n- Proxyware.Microleaves: Confirmed proxyware SDK artifact.\n- Proxyware.Quantum: Con...",
+        "desc": "[b]Original filename (SHA256)[/b] : 8157750e851bd1c54561baa75c1d6e83a6f580952e5879173a1f16e186b2db22\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
