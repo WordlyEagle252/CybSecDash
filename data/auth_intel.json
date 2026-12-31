@@ -90,93 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "VT-u-17b276",
+        "id": "VT-f-a283f4",
         "severity": "CRITICAL",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://xssaf.com/files/Order_Confirmation_626994.vbs\n**Threat:** malware_download\n**...",
+        "desc": "Synthient classification: Proxyware.Quantum. Confirmed proxyware SDK artifact. #proxyware https://synthient.com/context/...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-u-e047fc",
+        "id": "VT-f-a27e26",
         "severity": "CRITICAL",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "**URL found on URLhaus**\n\n**URL:** hxxps://103.27.157.140/files/Order_Confirmation_626589.vbs\n**Threat:** malware_downlo...",
+        "desc": "Synthient proxyware classifications:\n- Proxyware.MassiveSDK: Confirmed proxyware SDK artifact.\n- Proxyware.Quantum: Conf...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-ac500f",
+        "id": "VT-f-a265e5",
         "severity": "CRITICAL",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_OBFUSC_XOR_AMSI_Indicators_Oct23\nRULE_TYPE: THOR APT Scanner's rule ...",
+        "desc": "Synthient classification: Proxyware.Quantum. Confirmed proxyware SDK artifact. #proxyware https://synthient.com/context/...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-ac500f",
+        "id": "VT-f-a25cf1",
         "severity": "CRITICAL",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_PS1_OFBUSC_XOR_Encryption_Aug23\nRULE_TYPE: THOR APT Scanner's rule s...",
+        "desc": "Synthient proxyware classifications:\n- Proxyware.MassiveSDK: Confirmed proxyware SDK artifact.\n- Proxyware.Quantum: Conf...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-1a4d1d",
+        "id": "VT-f-e7e076",
         "severity": "CRITICAL",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_PS1_Dropper_Indicators_Oct23\nRULE_TYPE: THOR APT Scanner's rule set ...",
+        "desc": "Joe Sandbox Analysis: \n\t\t\t\nVerdict: MAL\nScore: 100/100\nThreat Name: CASTLEBOT, ReverseShell\nDomains: xssaf.com llmvvfvfm...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-dea710",
+        "id": "VT-f-a25a08",
         "severity": "CRITICAL",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
+        "product": "Endpoint / System Artifact",
+        "source": "VirusTotal",
+        "desc": "Synthient classification: Proxyware.Quantum. Confirmed proxyware SDK artifact. #proxyware https://synthient.com/context/...",
+        "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
+    },
+    {
+        "id": "VT-f-a253c6",
+        "severity": "CRITICAL",
+        "date": "2026-12-31",
+        "product": "Endpoint / System Artifact",
+        "source": "VirusTotal",
+        "desc": "Synthient proxyware classifications:\n- Proxyware.MassiveSDK: Confirmed proxyware SDK artifact.\n- Proxyware.Quantum: Conf...",
+        "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
+    },
+    {
+        "id": "VT-f-a24a47",
+        "severity": "CRITICAL",
+        "date": "2026-12-31",
+        "product": "Endpoint / System Artifact",
+        "source": "VirusTotal",
+        "desc": "Synthient proxyware classifications:\n- Proxyware.MassiveSDK: Confirmed proxyware SDK artifact.\n- Proxyware.Quantum: Conf...",
+        "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
+    },
+    {
+        "id": "VT-f-f43696",
+        "severity": "CRITICAL",
+        "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
         "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_GravityRAT_Jan26\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: http...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-99324c",
+        "id": "VT-f-a2496a",
         "severity": "CRITICAL",
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Base64_Encoded_Hex_Encoded_Code\nRULE_TYPE: Community \ud83d\udc65\nRULE_LINK: ht...",
-        "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
-    },
-    {
-        "id": "VT-f-23625d",
-        "severity": "CRITICAL",
-        "date": "2026-12-30",
-        "product": "Endpoint / System Artifact",
-        "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_GravityRAT_Jan26\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: http...",
-        "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
-    },
-    {
-        "id": "VT-f-6ac620",
-        "severity": "CRITICAL",
-        "date": "2026-12-30",
-        "product": "Endpoint / System Artifact",
-        "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_Encoded_ScriptHeader_Feb19\nRULE_TYPE: THOR APT Scanner's rule set on...",
-        "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
-    },
-    {
-        "id": "VT-f-ac500f",
-        "severity": "CRITICAL",
-        "date": "2026-12-30",
-        "product": "Endpoint / System Artifact",
-        "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_PowerShell_Disable_MicrosoftDefender_Features_Jan22_1\nRULE_TYPE: THO...",
+        "desc": "Synthient proxyware classifications:\n- Proxyware.Microleaves: Confirmed proxyware SDK artifact.\n- Proxyware.Quantum: Con...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
