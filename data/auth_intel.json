@@ -1,5 +1,14 @@
 [
     {
+        "id": "OTX-6b2ce4f5",
+        "severity": "HIGH",
+        "date": "2027-01-01",
+        "product": "Enterprise Infrastructure",
+        "source": "AlienVault OTX",
+        "desc": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
+    },
+    {
         "id": "OTX-6b367888",
         "severity": "HIGH",
         "date": "2026-12-31",
@@ -81,102 +90,93 @@
         "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
     },
     {
-        "id": "OTX-6b3449b2",
-        "severity": "HIGH",
-        "date": "2026-12-30",
-        "product": "Enterprise Infrastructure",
-        "source": "AlienVault OTX",
-        "desc": "RPG Stealer: Signed macOS stealer and RAT posing as a Chrome updater",
-        "remediation": "Deploy Indicators of Compromise (IOCs) to firewall perimeter. Block malicious outbound traffic."
-    },
-    {
-        "id": "VT-d-checke",
+        "id": "VT-f-7f9782",
         "severity": "CRITICAL",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "malware and/or phishing",
+        "desc": "#malware #qqpass\n[b]VT Collection:[/b] https://www.virustotal.com/gui/collection/b96fef8bbf2cfeb2c34099320827ca2b07bda52...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-96cd77",
+        "id": "VT-f-776103",
         "severity": "CRITICAL",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 96cd776e2195d0118abcb3ed44decbdcb52d17ba7e083315393f98512617a970\n\nComment added on 2027-01-01...",
+        "desc": "Joe Sandbox Analysis: \n\t\t\t\nVerdict: MAL\nScore: 100/100\nThreat Name: Vidar\nMalware Config: see the report for the full ma...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-c9dbb3",
+        "id": "VT-f-94db3d",
         "severity": "CRITICAL",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_RANSOM_Babuk_May23\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: ht...",
+        "desc": "ELF DIGEST non-profit Sandbox:\n\n\n Analysis Report: https://elfdigest.com/brief/94db3d7cd7dd81622757212e390eded3d2ba0ff0d...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-f08ab7",
+        "id": "VT-f-9ed9ae",
         "severity": "CRITICAL",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_NjRat_Jul26\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: https://v...",
+        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: SUSP_PE_Themida_Packed_Nov22\nRULE_TYPE: THOR APT Scanner's rule set only ...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-c9dbb3",
+        "id": "VT-f-e64227",
         "severity": "CRITICAL",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "YARA Signature Match - THOR APT Scanner\n\nRULE: MAL_RANSOM_Warlock_Aug25\nRULE_TYPE: VALHALLA rule feed only \u26a1\nRULE_LINK: ...",
+        "desc": "[b]Original filename (SHA256)[/b] : e64227f7d58c526991b358a47bcd02d2b1391c8ed0ff9d392cd65881e7e5adeb\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-22a764",
+        "id": "VT-f-98c4d9",
         "severity": "CRITICAL",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename (SHA256)[/b] : 22a764e89b40b212f0add21bf5a65070513e2d86333f380d9f21c06cfb01497b\n\nComment added on 2...",
+        "desc": "[b]Original filename[/b] : 98c4d991e9d2f672d9663ced81e81d494db1c114f188950bd29f65b5551a5e70\n\nComment added on 2027-01-01...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-d-simonb",
+        "id": "VT-f-07fe7c",
         "severity": "CRITICAL",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "malware and/or phishing",
+        "desc": "[b]Original filename (SHA256)[/b] : 07fe7c1e16245e9005702c1dc1d2e880886e56f3e34c4aae9f0315518712adaa\n\nComment added on 2...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-96bd95",
+        "id": "VT-f-07fe7c",
         "severity": "CRITICAL",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "[b]Original filename[/b] : 96bd953ee7e16336c62ff81ce337c4544ad53c0594c7836fcdfb088c3dfe30d0\n\nComment added on 2027-01-01...",
+        "desc": "**File Info:**\n\n**Filename:**\n2027-01-01_af12064a55d39871d3f942a6589d50a1_amadey_elex_redline-stealer_rhadamanthys_smoke...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-d-butsuz",
+        "id": "VT-f-c166b6",
         "severity": "CRITICAL",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "malware and/or phishing",
+        "desc": "[b]Original filename[/b] : c166b61b7e374d763d743d39e8847c5cd6638b25083a93dd44437ec038ec3a45\n\nComment added on 2027-01-01...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     },
     {
-        "id": "VT-f-5e9a89",
+        "id": "VT-f-25f466",
         "severity": "CRITICAL",
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "product": "Endpoint / System Artifact",
         "source": "VirusTotal",
-        "desc": "ELF DIGEST non-profit Sandbox:\n\n\n Analysis Report: https://elfdigest.com/brief/5e9a8941fc1ad738d28122595409cebec228d07ba...",
+        "desc": "Apprunie Static Analysis Summary\nFile: Dropbox_281.4.5455_Machine_X64_exe_en-US.exe (304.2 MiB, EXE)\nSHA-256: 25f466ec26...",
         "remediation": "Isolate the host immediately. Run a comprehensive EDR artifact sweep for the associated hash identifier."
     }
 ]
